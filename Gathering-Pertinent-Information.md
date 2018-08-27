@@ -33,12 +33,8 @@ Presently there are some similar robots which can draw on curved surfaces for ex
 | 7   | USB Cable| Used for connections|https://youtu.be/k7ts3ssKVdQ https://youtu.be/GMck43vslcU
 | 8   | Arduino IDE|...|https://youtu.be/nbD_V4QtNvY
 | 9   | Matlab (with Arduino IO)| Used for programming the device|https://youtu.be/cLOdKEkuma0
-| 10  | Servos| Rotational purpose
-
-## References
-1 https://youtu.be/jdTpHMvSCL4
-
-2 https://youtu.be/E9p_zA0w-XM
+| 10  | Servos| Rotational purpose|
+https://youtu.be/LXURLvga8bQ
 
 ## Brief about each component
 ### Stepper motor
@@ -73,3 +69,7 @@ USB (abbreviation of Universal Serial Bus) is an industry standard that establis
 ### Matlab
 ![](https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png)
 MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment and proprietary programming language developed by MathWorks. MATLAB allows matrix manipulations, plotting of functions and data, implementation of algorithms, creation of user interfaces, and interfacing with programs written in other languages, including C, C++, C#, Java, Fortran and Python.
+
+## References
+1 https://youtu.be/LXURLvga8bQ
+2 https://youtu.be/E9p_zA0w-XM
