@@ -64,7 +64,7 @@ The purpose of a ball bearing is to reduce rotational friction and support radia
 A caster (also castor according to some dictionaries) is a wheeled device typically mounted to a larger object that enables relatively easy rolling movement of the object. Casters are essentially special housings that include a wheel, facilitating the installation of wheels on objects. Casters are found virtually everywhere, from office desk chairs to shipyards, from hospital beds to automotive factories. They range in size from the very small furniture casters to massive industrial casters, and individual load capacities span 100 pounds (45 kg) or less to 100,000 pounds (45 t). Wheel materials include cast iron, plastic, rubber, polyurethane, forged steel, stainless steel, aluminum, and more.
 
 ### Adruino UNO
-
+![](https://upload.wikimedia.org/wikipedia/commons/7/71/Arduino-uno-perspective-transparent.png)
 The Arduino UNO is a widely used open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits.
 
 ### USB cable
