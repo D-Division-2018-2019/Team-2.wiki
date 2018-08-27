@@ -6,11 +6,9 @@ Today robots are widely used in many fields & disciplines. A robot is a machine,
 Robots are also contributing in the field of art and craft, one among those is cylindrical drawing robot which can draw various styles and patterns on curved surfaces of cylindrical objects, such as objects like flower vase, bottles, glass, etc. These robots are mostly useful in painting & decorating cylindrical objects which is time saving and can draw exact patterns on curved surface with more precision as compared to human work. This robot can draw various patterns of our desire without any signs of mistake.The designs/patterns is fed to the cylindrical drawing robot through a computer application.
 
 ## Prototype Model Image:
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvg40v_ncRLFkxsoxLfZf7ypIiSKpd520hPMzFd3C5PpYenbBjpA)
 
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvg40v_ncRLFkxsoxLfZf7ypIiSKpd520hPMzFd3C5PpYenbBjpA
-
-
-Presently there are some similar robots which can draw on curved surfaces for example:
+* Presently there are some similar robots which can draw on curved surfaces for example:
 
 1)JONOME- Desktop robots drawing on a curved surface.[1](https://youtu.be/jdTpHMvSCL4)
 
