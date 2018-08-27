@@ -43,6 +43,7 @@ Presently there are some similar robots which can draw on curved surfaces for ex
 
 ## Brief about each component
 ### Stepper motor
+![](https://upload.wikimedia.org/wikipedia/commons/8/83/Nema_17_Stepper_Motor.jpg)
 A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
 
 ### DC Battery
