@@ -33,8 +33,7 @@ Presently there are some similar robots which can draw on curved surfaces for ex
 | 7   | USB Cable| Used for connections|https://youtu.be/k7ts3ssKVdQ https://youtu.be/GMck43vslcU
 | 8   | Arduino IDE|...|https://youtu.be/nbD_V4QtNvY
 | 9   | Matlab (with Arduino IO)| Used for programming the device|https://youtu.be/cLOdKEkuma0
-| 10  | Servos| Rotational purpose|
-https://youtu.be/LXURLvga8bQ
+| 10  | Servos| Rotational purpose|https://youtu.be/LXURLvga8bQ
 
 ## Brief about each component
 ### Stepper motor
