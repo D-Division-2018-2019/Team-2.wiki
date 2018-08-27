@@ -14,17 +14,17 @@ need for a machine which automates the process.
 Sl.no|Questions like|Client's response|Achievement
 -----|--------------|----------------|-----------
 1.| What must be the basic functioning of the device?| The device must draw,paint and design on cylindrical surfaces| Objective
-2.| Who will be using the device? | All age groups|...
-3.| What should the size of the cylindrical drawing robot be?| Not  bigger than an air conditioner |...
-4.| Should the device be portable? | It is not of concern..Static device is acceptable |...
-5.| What kind of designs should it be able to draw?| Flowers,symmetric designs and waves|...
-6.| What quality you expect ?| The design quality should be very good and the designs must be precise|..
+2.| Who will be using the device? | All age groups|''
+3.| What should the size of the cylindrical drawing robot be?| Not  bigger than an air conditioner |''
+4.| Should the device be portable? | It is not of concern..Static device is acceptable |''
+5.| What kind of designs should it be able to draw?| Flowers,symmetric designs and waves|''
+6.| What quality you expect ?| The design quality should be very good and the designs must be precise|''
 7.| What is the budget? | As cheap as possible. Most expected to be below Rs.7000| Constraints
-8.| What must it's battery backup be?| It must work a good time in power cuts|...
-9.| What all colours do you expect in the device?| It must possess all kind of primary and secondary colours|...
-10.| What is the expected date for the installation of the robot?| 3-4 months from now|...
+8.| What must it's battery backup be?| It must work a good time in power cuts|''
+9.| What all colours do you expect in the device?| It must possess all kind of primary and secondary colours|''
+10.| What is the expected date for the installation of the robot?| 3-4 months from now|''
 11.| What other functions you expect to be included?| There should be a user interface for selection of designs|Functions
-12.| What kind of cylindrical shapes it should be able to design on?| Spherical, cylindrical and conical vessels |...
+12.| What kind of cylindrical shapes it should be able to design on?| Spherical, cylindrical and conical vessels |''
 
 ### Client's major concerns
 Sl.no| Objective
