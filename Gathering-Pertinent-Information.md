@@ -29,12 +29,11 @@ Presently there are some similar robots which can draw on curved surfaces for ex
 | 3   | Breadboard|
 | 4   | Ball bearing|
 | 5   | Pen Holder (Clothespin)
-| 6   | Caster wheels
-| 7   | Arduino uno
-| 8   | USB Cable
-| 9   | Arduino IDE
-| 10  | Matlab (with Arduino IO)  
-| 11  | Servos
+| 6   | Arduino uno
+| 7   | USB Cable
+| 8   | Arduino IDE
+| 9   | Matlab (with Arduino IO)  
+| 10  | Servos
 
 ## References
 1 https://youtu.be/jdTpHMvSCL4
