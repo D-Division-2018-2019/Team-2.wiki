@@ -19,7 +19,7 @@ Sl.no|Questions like|Client's response|Achievement
 4.| Should the device be portable? | It is not of concern..Static device is acceptable |''
 5.| What kind of designs should it be able to draw?| Flowers,symmetric designs and waves|''
 6.| What quality you expect ?| The design quality should be very good and the designs must be precise|''
-7.| What is the budget? | As cheap as possible. Most expected to be below Rs.7000| Constraints
+7.| What is the budget? | As cheap as possible. Most expected to be below Rs.3000| Constraints
 8.| What must it's battery backup be?| It must work a good time in power cuts|''
 9.| What all colours do you expect in the device?| It must possess all kind of primary and secondary colours|''
 10.| What is the expected date for the installation of the robot?| 3-4 months from now|''
@@ -54,12 +54,12 @@ objects like flower vase, bottle, glass, etc. which is easy to use and portable.
 
 ### constraints 
 * Time limit- 3 months from now
-* Budget limit- below Rs.7000
+* Budget limit- below Rs.3000
 * Size- the size of standard A.C.
 
 ## Definition v.2
 There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical
-objects like flower vase, bottle, glass, etc. which is easy to use and portable. It must draw designs with precision and must work even in power cuts. It is to be prepared in 3 months within the budget of Rs.7000 and the size must be as big as a standard air conditioner.
+objects like flower vase, bottle, glass, etc. which is easy to use and portable. It must draw designs with precision and must work even in power cuts. It is to be prepared in 3 months within the budget of Rs.3000 and the size must be as big as a standard air conditioner.
 
 ### Functions
 * User interface for selection of designs
@@ -67,9 +67,9 @@ objects like flower vase, bottle, glass, etc. which is easy to use and portable.
 
 ## Definition v.3
 There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical
-objects like flower vase, bottle, glass, etc. which is easy to use and portable. It must draw designs with precision and must work even in power cuts. It is to be prepared in 3 months, within the budget of Rs.7000 and the size must be as big as a standard air conditioner , which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders.
+objects like flower vase, bottle, glass, etc. which is easy to use and portable. It must draw designs with precision and must work even in power cuts. It is to be prepared in 3 months, within the budget of Rs.3000 and the size must be as big as a standard air conditioner , which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders.
 
 
 # Problem Definition
 `There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical`
-`objects like flower vase, bottle, glass, etc. which is easy to use and portable. It must draw designs with precision and must work even in power cuts. It is to be prepared in 3 months ,within the budget of Rs.7000 and the size must be as big as a standard air conditioner , which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders.`
+`objects like flower vase, bottle, glass, etc. which is easy to use and portable. It must draw designs with precision and must work even in power cuts. It is to be prepared in 3 months ,within the budget of Rs.3000 and the size must be as big as a standard air conditioner , which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders.`
