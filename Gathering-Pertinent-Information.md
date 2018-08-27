@@ -47,6 +47,7 @@ Presently there are some similar robots which can draw on curved surfaces for ex
 A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
 
 ### DC Battery
+![](https://cdn.shopify.com/s/files/1/0615/2193/products/IMG_0897_1_947734c5-bab1-4971-b1e5-97cb20d74767.jpg?v=1495596106)
 An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smartphones, and electric cars. When a battery is supplying electric power, its positive terminal is the cathode and its negative terminal is the anode. The terminal marked negative is the source of electrons that when connected to an external circuit will flow and deliver energy to an external device. 
 
 ### Breadboard
