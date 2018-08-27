@@ -17,9 +17,16 @@ Presently there are some similar robots which can draw on curved surfaces for ex
  
 |Sl.NO| Components|
 |-----|----------|
-| 1   |Stepper motor|
+| 1   | Stepper motor|
 | 2   | 12V DC Battery|
 | 3   | Breadboard|
 | 4   | Ball bearing|
+| 5   | Pen Holder (Clothespin)
+| 6   | Caster wheels
+| 7   | Arduino uno
+| 8   | USB Cable
+| 9   | Arduino IDE
+| 10  | Matlab (with Arduino IO)  
+| 11  | Servos
 
-                                            
+                   
