@@ -67,9 +67,9 @@ objects like flower vase, bottle, glass, etc. which is easy to use and portable.
 
 ## Definition v.3
 There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical
-objects like flower vase, bottle, glass, etc. which is easy to use and portable. It must draw designs with precision and must work even in power cuts. It is to be prepared in 3 months within the budget of Rs.7000 and the size must be as big as a standard air conditioner , which has a user interface for selection of the design on the curved surfaces like sphere, come and cylinders.
+objects like flower vase, bottle, glass, etc. which is easy to use and portable. It must draw designs with precision and must work even in power cuts. It is to be prepared in 3 months, within the budget of Rs.7000 and the size must be as big as a standard air conditioner , which has a user interface for selection of the design on the curved surfaces like sphere, come and cylinders.
 
 
 # Problem Definition
 `There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical`
-`objects like flower vase, bottle, glass, etc. which is easy to use and portable. It must draw designs with precision and must work even in power cuts. It is to be prepared in 3 months within the budget of Rs.7000 and the size must be as big as a standard air conditioner , which has a user interface for selection of the design on the curved surfaces like sphere, come and cylinders.`
+`objects like flower vase, bottle, glass, etc. which is easy to use and portable. It must draw designs with precision and must work even in power cuts. It is to be prepared in 3 months ,within the budget of Rs.7000 and the size must be as big as a standard air conditioner , which has a user interface for selection of the design on the curved surfaces like sphere, come and cylinders.`
