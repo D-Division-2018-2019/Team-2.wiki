@@ -1,0 +1,58 @@
+# Problem Definition
+## Case Study
+* **Need statement**- Cylindrical Drawing Robot.
+* **Designers**- Sharanbasav Hallur(403), Ranjeet Shingade(467), Omkar Chitragar(460), Shreyas Nanikar(413).
+* **Client**- Madhu Asundi.
+* **Users**- Artists, Interior designers.
+
+### Need statement by the client
+Styles and patterns are to be created on cylindrical
+objects like flower vase, bottle, glass, etc. There is a
+need for a machine which automates the process.
+
+## Enquiry with the client
+Sl.no|Questions like|Client's response|Achievement
+-----|--------------|----------------|-----------
+1.| What must be the basic functioning of the device?| The device must draw,paint and design on cylindrical surfaces| Objective
+2.| Who will be using the device? | All age groups|...
+3.| What should the size of the cylindrical drawing robot be?|As small, to be able to carry it|...
+4.| Should the device be portable? | It is not of concern..Static device is acceptable |...
+5.| What kind of designs should it be able to draw?| Flowers,symmetric designs and waves|...
+6.| What quality you expect ?| The design quality should be very good and the designs must be precise|..
+7.| What is the budget? | As cheap as possible| Constraints
+8.| What must it's battery backup be?| It must work a good time in power cuts|...
+9.| What all colours do you expect in the device?| It must possess all kind of primary and secondary colours|...
+10.| What is the expected date for the installation of the robot?| 3-4 months from now|...
+11.| What other functions you expect to be included?| There should be a menu for selection of designs|Functions
+12.| What kind of cylindrical shapes it should be able to design on?| Spherical, cylindrical and conical vessels |...
+
+### Client's major concerns
+Sl.no| Objective
+-----|----------
+1.| Ease of usage
+2.| Variation in designs
+3.| Precision
+4.| Battery capacity
+
+## Pair wise comparison chart(PCC)
+Objectives|Ease of usage|Variation in design|Precision|Battery backup|Score
+----------|-------------|-----------|---------|--------------|-----
+**Ease of usage**|****|0|0|1|1
+**Variation in design**|1|****|1|1|3
+**Precision**|1|0|****|1|2
+**Battery backup**|0|0|0|****|0
+
+### Rank wise objective list
+1. Variation in design
+2. Precision
+3. Ease of usage
+4. Battery backup
+
+## Definition v.1
+There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical
+objects like flower vase, bottle, glass, etc. which is easy to use and portable. It must draw designs with precision and must work even in power cuts.
+
+### constraints 
+Time limit- 3-4 months from now
+Budget limit- as cheap as possible 
+
