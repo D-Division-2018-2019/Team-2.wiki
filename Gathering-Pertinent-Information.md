@@ -30,7 +30,7 @@ Presently there are some similar robots which can draw on curved surfaces for ex
 | 4   | Ball bearing| Reduces friction,helps in rotation|https://youtu.be/RihQOUNsN9c
 | 5   | Pen Holder (Clothespin)| Holds the pen for design
 | 6   | Arduino uno|It is the microprocessor,graphics processing unit|https://youtu.be/fWfhj0s5cqs
-| 7   | USB Cable| Used for connections|
+| 7   | USB Cable| Used for connections|https://youtu.be/k7ts3ssKVdQ https://youtu.be/GMck43vslcU
 | 8   | Arduino IDE
 | 9   | Matlab (with Arduino IO)| Used for programming the device
 | 10  | Servos| Rotational purpose
