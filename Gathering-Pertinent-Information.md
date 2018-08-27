@@ -59,9 +59,7 @@ A breadboard is a construction base for prototyping of electronics. Originally i
 A ball bearing is a type of rolling-element bearing that uses balls to maintain the separation between the bearing races.
 The purpose of a ball bearing is to reduce rotational friction and support radial and axial loads. It achieves this by using at least three races to contain the balls and transmit the loads through the balls. In most applications, one race is stationary and the other is attached to the rotating assembly (e.g., a hub or shaft). As one of the bearing races rotates it causes the balls to rotate as well. Because the balls are rolling they have a much lower coefficient of friction than if two flat surfaces were sliding against each other.
 
-### Caster wheels
-![](https://upload.wikimedia.org/wikipedia/commons/9/99/Swivel_Caster_with_Poly_Brake.jpg)
-A caster (also castor according to some dictionaries) is a wheeled device typically mounted to a larger object that enables relatively easy rolling movement of the object. Casters are essentially special housings that include a wheel, facilitating the installation of wheels on objects. Casters are found virtually everywhere, from office desk chairs to shipyards, from hospital beds to automotive factories. They range in size from the very small furniture casters to massive industrial casters, and individual load capacities span 100 pounds (45 kg) or less to 100,000 pounds (45 t). Wheel materials include cast iron, plastic, rubber, polyurethane, forged steel, stainless steel, aluminum, and more.
+
 
 ### Adruino UNO
 ![](https://upload.wikimedia.org/wikipedia/commons/7/71/Arduino-uno-perspective-transparent.png)
