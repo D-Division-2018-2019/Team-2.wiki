@@ -10,9 +10,9 @@ Robots are also contributing in the field of art and craft, one among those is c
 
 * Presently there are some similar robots which can draw on curved surfaces for example:
 
-1)JONOME- Desktop robots drawing on a curved surface.[1](https://youtu.be/jdTpHMvSCL4)
+  1)JONOME- Desktop robots drawing on a curved surface.[1](https://youtu.be/jdTpHMvSCL4)
 
-2)ELEKS MAKER- Egg surface drawing robot.[2](https://youtu.be/E9p_zA0w-XM)
+  2)ELEKS MAKER- Egg surface drawing robot.[2](https://youtu.be/E9p_zA0w-XM)
 
 ## Few pictures of robots drawing on curved surfaces:
 
