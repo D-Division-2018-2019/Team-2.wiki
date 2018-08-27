@@ -22,18 +22,18 @@ Presently there are some similar robots which can draw on curved surfaces for ex
 
 ## List of components required
  
-|Sl.NO| Components|
-|-----|----------|
-| 1   | Stepper motor|
-| 2   | 12V DC Battery|
-| 3   | Breadboard|
-| 4   | Ball bearing|
-| 5   | Pen Holder (Clothespin)
-| 6   | Arduino uno
-| 7   | USB Cable
+|Sl.NO| Components|Mechanism|Link for more information|
+|-----|----------|---------|-----------------------|
+| 1   | Stepper motor| Rotates the cylindrical object in steps |https://youtu.be/eyqwLiowZiU
+| 2   | 12V DC Battery|Provides the device with current
+| 3   | Breadboard| Gives an easy circuiting way
+| 4   | Ball bearing| Reduces friction,helps in rotation
+| 5   | Pen Holder (Clothespin)| Holds the pen for design
+| 6   | Arduino uno|It is the microprocessor,graphics processing unit
+| 7   | USB Cable| Used for connections
 | 8   | Arduino IDE
-| 9   | Matlab (with Arduino IO)  
-| 10  | Servos
+| 9   | Matlab (with Arduino IO)| Used for programming the device
+| 10  | Servos| Rotational purpose
 
 ## References
 1 https://youtu.be/jdTpHMvSCL4
