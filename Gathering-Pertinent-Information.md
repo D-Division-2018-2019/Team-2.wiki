@@ -72,4 +72,5 @@ The Arduino UNO is a widely used open-source microcontroller board based on the 
 USB (abbreviation of Universal Serial Bus) is an industry standard that establishes specifications for cables, connectors and protocols for connection, communication and power supply between personal computers and their peripheral devices.
 
 ### Matlab
+![](https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png)
 MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment and proprietary programming language developed by MathWorks. MATLAB allows matrix manipulations, plotting of functions and data, implementation of algorithms, creation of user interfaces, and interfacing with programs written in other languages, including C, C++, C#, Java, Fortran and Python.
