@@ -25,8 +25,8 @@ Presently there are some similar robots which can draw on curved surfaces for ex
 |Sl.NO| Components|Mechanism|Link for more information|
 |-----|----------|---------|-----------------------|
 | 1   | Stepper motor| Rotates the cylindrical object in steps |https://youtu.be/eyqwLiowZiU
-| 2   | 12V DC Battery|Provides the device with current
-| 3   | Breadboard| Gives an easy circuiting way
+| 2   | 12V DC Battery|Provides the device with current|https://youtu.be/JQfDd2YEA6M
+| 3   | Breadboard| Gives an easy circuiting way|https://youtu.be/k9jcHB9tWko
 | 4   | Ball bearing| Reduces friction,helps in rotation
 | 5   | Pen Holder (Clothespin)| Holds the pen for design
 | 6   | Arduino uno|It is the microprocessor,graphics processing unit
