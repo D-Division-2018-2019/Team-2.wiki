@@ -12,7 +12,7 @@ Robots are also contributing in the field of art and craft, one among those is c
 
   1)JONOME- Desktop robots drawing on a curved surface.[1](https://youtu.be/jdTpHMvSCL4)
 
-  2)ELEKS MAKER- Egg surface drawing robot.[2](https://youtu.be/E9p_zA0w-XM
+  2)ELEKS MAKER- Egg surface drawing robot.[2](https://youtu.be/E9p_zA0w-XM)
  
 
 ## List of components required
@@ -66,4 +66,5 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
 
 ## References
 1 https://youtu.be/LXURLvga8bQ
+
 2 https://youtu.be/E9p_zA0w-XM
