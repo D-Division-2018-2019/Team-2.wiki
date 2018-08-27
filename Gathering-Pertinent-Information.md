@@ -68,6 +68,7 @@ A caster (also castor according to some dictionaries) is a wheeled device typica
 The Arduino UNO is a widely used open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits.
 
 ### USB cable
+![](https://upload.wikimedia.org/wikipedia/commons/5/5c/Amazon_Basics_USB_cable.jpg)
 USB (abbreviation of Universal Serial Bus) is an industry standard that establishes specifications for cables, connectors and protocols for connection, communication and power supply between personal computers and their peripheral devices.
 
 ### Matlab
