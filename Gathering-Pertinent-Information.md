@@ -12,15 +12,7 @@ Robots are also contributing in the field of art and craft, one among those is c
 
   1)JONOME- Desktop robots drawing on a curved surface.[1](https://youtu.be/jdTpHMvSCL4)
 
-  2)ELEKS MAKER- Egg surface drawing robot.[2](https://youtu.be/E9p_zA0w-XM)
-
-## Few pictures of robots drawing on curved surfaces:
-
-
-
-
-
-
+  2)ELEKS MAKER- Egg surface drawing robot.[2](https://youtu.be/E9p_zA0w-XM
  
 
 ## List of components required
