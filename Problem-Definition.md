@@ -60,7 +60,7 @@ objects like flower vase, bottle, glass, etc. which has a variety of designs, an
 ## Definition v.2
 There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical
 objects like flower vase, bottle, glass, etc. which has a variety of designs, and draws designs with precision,which must be easy to use and must work even in power cuts.
-It is to be prepared in 3 months, within the budget of Rs.3000 and the size must be as big as a standard air conditioner.
+It is to be prepared in 3 months, within the budget of Rs.3000 and the size must not be bigger than a standard air conditioner.
 
 ### Functions
 * User interface for selection of designs
