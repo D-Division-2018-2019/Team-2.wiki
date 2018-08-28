@@ -74,6 +74,7 @@ It is to be prepared in a span of 3 months, within the budget of Rs.3000 and the
 ### Functions
 * Hold the cylindrical object 
 * Must draw on spherical,conical and cylindrical surfaces
+* Draws circular , zig-zag, symmetrical, linear patterns
 
 ## Definition v.3
 There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical
