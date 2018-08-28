@@ -45,9 +45,8 @@ Fig.6 Tretron [[15]](https://www.evilmadscientist.com/2016/tennis-balls-in-the-e
 
 Fig.7 Eggbot robot pro [[16]](https://www.robotshop.com/en/eggbot-robot-pro-kit.html)
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTef9kmzBqG9_F6Beb1tWrgl1ynD24-IswNkPm71i_vvE6Vd9D-)
 
-Fig.8 EleksEgg[[17]](https://www.kickstarter.com/projects/938509544/eleksegg-cnc-drawing-machine)
+
 
 ## DIY Projects:
 
@@ -176,9 +175,6 @@ https://www.evilmadscientist.com/2016/tennis-balls-in-the-eggbot/
 
 16 Eggbot robot pro. Ritrieved from
 https://www.robotshop.com/en/eggbot-robot-pro-kit.html
-
-17 EleksEgg CNC Drawing Machine. Retrieved from
-https://www.kickstarter.com/projects/938509544/eleksegg-cnc-drawing-machine
 
 18 Popular items for zigzag vase. Retrieved from
 https://www.etsy.com/market/zigzag_vase
