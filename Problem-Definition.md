@@ -18,10 +18,10 @@ Sl.no|Questions like|Client's response|Achievement
 3.| Should the device be portable? | It is not of concern..Static device is acceptable |''
 4.| What kind of designs should it be able to draw?| Flowers,symmetric designs and waves|''
 5.| What quality of design you expect ?| The design quality should be very good and the designs must be precise|''
-6.| What is the budget? | As cheap as possible. Most expected to be below Rs.3000| Constraints
-7.| What should the size of the cylindrical drawing robot be?|Not more than 1 cu.ft |''
-8.| What must it's battery backup be?| It must work a good time in power cuts. Nearly 5000mah|''
-9.| What all colours do you expect in the device?| It must possess all kind of primary and secondary colours|''
+6.| What all colours do you expect in the device?| It must possess all kind of primary and secondary colours|''
+7.| What is the budget? | As cheap as possible. Most expected to be below Rs.3000| Constraints
+8.| What should the size of the cylindrical drawing robot be?|Not more than 1 cu.ft |''
+9.| What must it's battery backup be?| It must work a good time in power cuts. Nearly 5000mah|''
 10.| What is the expected date for the installation of the robot?| 3 months from now|''
 11.| What other functions you expect to be included?| There should be a user interface for selection of designs|Functions
 12.|What must be the basic functioning of the device?| The device must draw,paint and design on cylindrical surfaces|''
