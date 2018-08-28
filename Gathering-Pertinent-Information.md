@@ -12,11 +12,11 @@ Fig.1 Prototype model [[3]](https://www.kickstarter.com/projects/938509544/eleks
 
 * Presently there are some similar robots which can draw on curved surfaces for example:
 
-  1)JONOME- Desktop robots drawing on a curved surface. [Click here for video](https://youtu.be/jdTpHMvSCL4)
+  1) JONOME- Desktop robots drawing on a curved surface. [Click here for video](https://youtu.be/jdTpHMvSCL4)
 
   > Jonome robot's auxiliary axes function is used to draw on a curved surface. The robot in this video is drawing smiley faces on ping-pong balls. At a time it can draw on six balls one by one with perfect accuracy.This robot is used in toy manifacturing companies.It can draw on al the sperical surfaced object.
 
-  2)ELEKS MAKER- Egg surface drawing robot.[Click here for video](https://youtu.be/E9p_zA0w-XM)
+  2) ELEKS MAKER- Egg surface drawing robot.[Click here for video](https://youtu.be/E9p_zA0w-XM)
 
   > EleksEgg is a compact, easy to use art robot that can draw on small spherical and egg-shaped objects. EleksEgg have. EleksEgg is a highly adjustable machine, designed to draw on all kinds of things that are normally "impossible" to print on. Not just eggs but Ping pong balls, golf balls, lacrosse balls, large marbles, stone balls, ball bearings, mini pumpkins, light bulbs, holiday ornaments and wine glasses are just some of the other items that have been drawn on. It can print on almost anything  that’s sturdy, spherical or ellipsoidal, will fit in the robot, and has a fairly smooth surface.
 
