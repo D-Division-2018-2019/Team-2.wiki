@@ -25,29 +25,25 @@ Fig.1 Prototype model [[3]](https://www.kickstarter.com/projects/938509544/eleks
 
 Fig.2 Eggbot [[11]](http://www.dx.com/p/GKTOOLS-GK-Egg-Draw-3-Egg-Drawing-Robot-CNC-Drawing-Machine-Egg-Writing-Robot-DIY-Education-Tool-EleksMaker-AXIDRAW-Eggbot-916508426 )
 
-
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9k8P0u8Ht3mXweAMUSTsHAUdX0Hnt772_vK4q3m2pKXKJhhS0EA)
 
 Fig.3 Ball designer bot [[12]](https://youtu.be/jdTpHMvSCL4)
 
-
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSBfRf1HDt4m8MVVZ5O8vlqvymw7IVeBtbUJl5fcHYyHGN2_L9jQ)
 
-
 Fig.4 Drawing on curved surface [[13]](http://sites.psu.edu/algotecton/2015/04/28/assignment-3-5-clarissa-dhaval/)
-
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcosPnjR--WWYeqAb0ZHKoi_9JXCOl6Usb2nFU6E5yBR-FBIAy)
 
 Fig.5 Ball emoji drawing bot [[14]](https://www.flickr.com/photos/oskay/5078229713/)
 
-
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYo3MXbKELv-n2UwDfmlC4f9_Dp_rsXZTkGzTkY1dcJeU7VwNbSg)
-
 
 Fig.6 Tretron [[15]](https://www.evilmadscientist.com/2016/tennis-balls-in-the-eggbot/)
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH6MoX5AgSN7tV9R68VA1Ow5stWfbrIXuJDgttnLZYZIZ1VUx2Ug)
 
+Fig.7 Eggbot robot pro [[16]](https://www.robotshop.com/en/eggbot-robot-pro-kit.html)
 ## DIY Projects:
 
 * [How to make a drawing robot.](https://youtu.be/PBkwgaEli7w)
@@ -61,7 +57,7 @@ Fig.6 Tretron [[15]](https://www.evilmadscientist.com/2016/tennis-balls-in-the-e
 
 ## List of components required
  
-|Sl.NO| Components|Mechanism|Online Price(in Rs.)|Link for more information|
+|Sl.NO| Components|Mechanism|Price(in Rs.)|Link for more information|
 |-----|----------|---------|----------|-----------------------|
 | 1   | Stepper motor| Rotates the cylindrical object in steps |250|https://youtu.be/eyqwLiowZiU
 | 2   | 12V DC Battery|Provides the device with current|800|https://youtu.be/JQfDd2YEA6M
@@ -172,6 +168,9 @@ https://www.flickr.com/photos/oskay/5078229713/
 
 15 Tretron bot. Retrived from
 https://www.evilmadscientist.com/2016/tennis-balls-in-the-eggbot/
+
+16 Eggbot robot pro. Ritrieved from
+https://www.robotshop.com/en/eggbot-robot-pro-kit.html
 
 20 Popular items for zigzag vase. Retrieved from
 https://www.etsy.com/market/zigzag_vase
