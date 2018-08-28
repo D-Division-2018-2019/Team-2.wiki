@@ -22,7 +22,7 @@ Fig.1 Prototype model [[3]](https://www.kickstarter.com/projects/938509544/eleks
 
 ## Some similar models:
 ![](http://img.dxcdn.com/productimages/sku_916508426_1.jpg)
-Fig.2 Eggbot 
+Fig.2 Eggbot [[11]](http://www.dx.com/p/GKTOOLS-GK-Egg-Draw-3-Egg-Drawing-Robot-CNC-Drawing-Machine-Egg-Writing-Robot-DIY-Education-Tool-EleksMaker-AXIDRAW-Eggbot-916508426 )
 
 ## DIY Projects:
 
@@ -133,6 +133,9 @@ https://www.kickstarter.com/projects/938509544/eleksegg-cnc-drawing-machine
 9 https://en.wikipedia.org/wiki/File:Amazon_Basics_USB_cable.jpg
 
 10 https://en.m.wikipedia.org/wiki/File:Matlab_Logo.png
+
+11 Egg drawing bot. Retrieved from
+http://www.dx.com/p/GKTOOLS-GK-Egg-Draw-3-Egg-Drawing-Robot-CNC-Drawing-Machine-Egg-Writing-Robot-DIY-Education-Tool-EleksMaker-AXIDRAW-Eggbot-916508426
 
 20 Popular items for zigzag vase. Retrieved from
 https://www.etsy.com/market/zigzag_vase
