@@ -22,15 +22,19 @@ Fig.1 Prototype model [[3]](https://www.kickstarter.com/projects/938509544/eleks
 
 ## Some similar models:
 ![](http://img.dxcdn.com/productimages/sku_916508426_1.jpg)
+
 Fig.2 Eggbot [[11]](http://www.dx.com/p/GKTOOLS-GK-Egg-Draw-3-Egg-Drawing-Robot-CNC-Drawing-Machine-Egg-Writing-Robot-DIY-Education-Tool-EleksMaker-AXIDRAW-Eggbot-916508426 )
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9k8P0u8Ht3mXweAMUSTsHAUdX0Hnt772_vK4q3m2pKXKJhhS0EA)
+
 Fig.3 Ball designer bot [[12]](https://youtu.be/jdTpHMvSCL4)
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSBfRf1HDt4m8MVVZ5O8vlqvymw7IVeBtbUJl5fcHYyHGN2_L9jQ)
+
 Fig.4 Drawing on curved surface [[13]](http://sites.psu.edu/algotecton/2015/04/28/assignment-3-5-clarissa-dhaval/)
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcosPnjR--WWYeqAb0ZHKoi_9JXCOl6Usb2nFU6E5yBR-FBIAy)
+
 Fig.5 Ball emoji drawing bot [[14]](https://www.flickr.com/photos/oskay/5078229713/)
 
 ## DIY Projects:
