@@ -47,7 +47,7 @@ Fig.7 Eggbot robot pro [[16]](https://www.robotshop.com/en/eggbot-robot-pro-kit.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTef9kmzBqG9_F6Beb1tWrgl1ynD24-IswNkPm71i_vvE6Vd9D-)
 
-Fig.8[[17]](https://www.kickstarter.com/projects/938509544/eleksegg-cnc-drawing-machine)
+Fig.8 EleksEgg[[17]](https://www.kickstarter.com/projects/938509544/eleksegg-cnc-drawing-machine)
 
 ## DIY Projects:
 
