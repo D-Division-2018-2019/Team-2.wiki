@@ -13,18 +13,19 @@ need for a machine which automates the process.
 ## Enquiry with the client
 Sl.no|Questions like|Client's response|Achievement
 -----|--------------|----------------|-----------
-1.| What must be the basic functioning of the device?| The device must draw,paint and design on cylindrical surfaces| Objective
+1.|What kind of cylindrical shapes it should be able to design on?| Spherical, cylindrical and conical vessels|Objective
 2.| Who will be using the device? | All age groups|''
-3.| What should the size of the cylindrical drawing robot be?| Not  bigger than an air conditioner |''
-4.| Should the device be portable? | It is not of concern..Static device is acceptable |''
-5.| What kind of designs should it be able to draw?| Flowers,symmetric designs and waves|''
-6.| What quality you expect ?| The design quality should be very good and the designs must be precise|''
-7.| What is the budget? | As cheap as possible. Most expected to be below Rs.3000| Constraints
-8.| What must it's battery backup be?| It must work a good time in power cuts|''
+3.| Should the device be portable? | It is not of concern..Static device is acceptable |''
+4.| What kind of designs should it be able to draw?| Flowers,symmetric designs and waves|''
+5.| What quality of design you expect ?| The design quality should be very good and the designs must be precise|''
+6.| What is the budget? | As cheap as possible. Most expected to be below Rs.3000| Constraints
+7.| What should the size of the cylindrical drawing robot be?|Not more than 1 cu.ft |''
+8.| What must it's battery backup be?| It must work a good time in power cuts. Nearly 5000mah|''
 9.| What all colours do you expect in the device?| It must possess all kind of primary and secondary colours|''
-10.| What is the expected date for the installation of the robot?| 3-4 months from now|''
+10.| What is the expected date for the installation of the robot?| 3 months from now|''
 11.| What other functions you expect to be included?| There should be a user interface for selection of designs|Functions
-12.| What kind of cylindrical shapes it should be able to design on?| Spherical, cylindrical and conical vessels |''
+12.|What must be the basic functioning of the device?| The device must draw,paint and design on cylindrical surfaces|''
+
 
 ## Literature survey
 Sl.no|Observations from Lit. survey|Requirements
@@ -61,12 +62,12 @@ objects like flower vase, bottle, glass, etc. which has a variety of designs lik
 ### constraints 
 * Time limit- 3 months from now
 * Budget limit- below Rs.3000
-* Size- the size of standard A.C.
+* Size- not bigger than 1 cu.ft
 
 ## Definition v.2
 There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical
 objects like flower vase, bottle, glass, etc. which has a variety of designs like circular, zig-zag, symmetrical patterns and designs with precision,which must be easy to use and must work even in power cuts.
-It is to be prepared in a span of 3 months, within the budget of Rs.3000 and the size must not be bigger than a standard air conditioner.
+It is to be prepared in a span of 3 months, within the budget of Rs.3000 and the size must not be bigger than 1 cu.ft.
 
 ### Functions
 * User interface for selection of designs
@@ -75,10 +76,10 @@ It is to be prepared in a span of 3 months, within the budget of Rs.3000 and the
 ## Definition v.3
 There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical
 objects like flower vase, bottle, glass, etc. which has a variety of designs like circular, zig-zag, symmetrical patterns   and designs with precision,which must be easy to use and must work even in power cuts.
-It is to be prepared in a span of 3 months, within the budget of Rs.3000 and the size must not be bigger than a standard air conditioner, which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders.
+It is to be prepared in a span of 3 months, within the budget of Rs.3000 and the size must not be bigger than 1 cu.ft. , which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders.
 
 
 # Problem Definition
 `There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical`
 `objects like flower vase, bottle, glass, etc. which has a variety of designs like circular, zig-zag, symmetrical patterns and designs with precision,which must be easy to use and must work even in power cuts.`
-`It is to be prepared in a span of 3 months, within the budget of Rs.3000 and the size must not be bigger than a standard air conditioner, which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders.`
+`It is to be prepared in a span of 3 months, within the budget of Rs.3000 and the size must not be bigger than 1 cu.ft. , which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders.`
