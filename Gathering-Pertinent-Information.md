@@ -31,7 +31,7 @@ Fig.3 Ball designer bot [[12]](https://youtu.be/jdTpHMvSCL4)
 Fig.4 Drawing on curved surface [[13]](http://sites.psu.edu/algotecton/2015/04/28/assignment-3-5-clarissa-dhaval/)
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcosPnjR--WWYeqAb0ZHKoi_9JXCOl6Usb2nFU6E5yBR-FBIAy)
-Fig.5 Ball emoji drawing bot [[14]] (https://www.flickr.com/photos/oskay/5078229713/)
+Fig.5 Ball emoji drawing bot [[14]](https://www.flickr.com/photos/oskay/5078229713/)
 
 ## DIY Projects:
 
