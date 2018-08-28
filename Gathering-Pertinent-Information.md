@@ -64,6 +64,9 @@ USB (abbreviation of Universal Serial Bus) is an industry standard that establis
 ![](https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png)
 MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment and proprietary programming language developed by MathWorks. MATLAB allows matrix manipulations, plotting of functions and data, implementation of algorithms, creation of user interfaces, and interfacing with programs written in other languages, including C, C++, C#, Java, Fortran and Python.
 
+## Surveys done:
+Our team visited many shops in order to make a survey on different types of flower vases,shapes and designs.
+
 ## References
 1 https://youtu.be/LXURLvga8bQ
 
