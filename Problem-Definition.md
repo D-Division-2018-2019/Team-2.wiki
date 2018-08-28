@@ -20,7 +20,7 @@ Sl.no|Questions like|Client's response|Achievement
 5.| What quality of design you expect ?| The design quality should be very good and the designs must be precise|''
 6.| What all colours do you expect in the device?| It must possess all kind of primary and secondary colours|''
 7.| What is the budget? | As cheap as possible. Most expected to be below Rs.3000| Constraints
-8.| What should the size of the cylindrical drawing robot be?|Not more than 1 cu.ft |''
+8.| What should the size of the cylindrical drawing robot be?|Must not occupy area more than 1 sq.ft |''
 9.| What must it's battery backup be?| It must work a good time in power cuts. Probably a 12V battery|''
 10.| What is the expected date for the installation of the robot?| 3 months from now|''
 11.| What other functions you expect to be included?| There should be a user interface for selection of designs|Functions
@@ -64,13 +64,13 @@ objects like flower vase, bottle, glass, etc. which has a variety of designs lik
 ### constraints 
 * Time limit- 3 months from now
 * Budget limit- below Rs.3000
-* Size- not bigger than 1 cu.ft
+* Size- must not occupy area more than 1 sq.ft.
 * Battery- 12 Volts
 
 ## Definition v.2
 There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical
 objects like flower vase, bottle, glass, etc. which has a variety of designs like circular, zig-zag, symmetrical patterns and designs with precision,which must be easy to use and has a battery of 12 Volts to work in power cuts.
-It is to be prepared in a span of 3 months, within the budget of Rs.3000 and the size must not be bigger than 1 cu.ft.
+It is to be prepared in a span of 3 months, within the budget of Rs.3000 and should not occupy area more than 1 sq.ft.
 
 ### Functions
 * Hold the cylindrical object 
@@ -80,10 +80,10 @@ It is to be prepared in a span of 3 months, within the budget of Rs.3000 and the
 ## Definition v.3
 There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical
 objects like flower vase, bottle, glass, etc. which has a variety of designs like circular, zig-zag, symmetrical patterns   and designs with precision,which must be easy to use and has a battery of 12 Volts to work in power cuts.
-It is to be prepared in a span of 3 months, within the budget of Rs.3000 and the size must not be bigger than 1 cu.ft. , which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders, which is held by the robot with proper cushioning.
+It is to be prepared in a span of 3 months, within the budget of Rs.3000 and should not occupy area more than 1 sq.ft. , which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders, which is held by the robot with proper cushioning.
 
 
 # Problem Definition
 `There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical`
 `objects like flower vase, bottle, glass, etc. which has a variety of designs like circular, zig-zag, symmetrical patterns and designs with precision,which must be easy to use and has a battery of 12 Volts to work in power cuts.`
-`It is to be prepared in a span of 3 months, within the budget of Rs.3000 and the size must not be bigger than 1 cu.ft. , which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders, which is held by the robot with proper cushioning.`
+`It is to be prepared in a span of 3 months, within the budget of Rs.3000 and should not occupy area more than 1 sq.ft. , which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders, which is held by the robot with proper cushioning.`
