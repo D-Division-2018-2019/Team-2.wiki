@@ -40,9 +40,9 @@ Fig. 2 Stepper motor [[4]](https://www.flickr.com/photos/33504192@N00/6963535992
 A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
 
 ### DC Battery
-![](https://cdn.shopify.com/s/files/1/0615/2193/products/IMG_0897_1_947734c5-bab1-4971-b1e5-97cb20d74767.jpg?v=1495596106)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/12V_7.5_Ah_Lead_Acid_Battery.JPG/320px-12V_7.5_Ah_Lead_Acid_Battery.JPG)
 
-Fig. 3 DC Battery [[5]](### https://www.firgelliauto.com/)
+Fig. 3 DC Battery [[5]](https://commons.wikimedia.org/wiki/File:12V_7.5_Ah_Lead_Acid_Battery.JPG)
 
 An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smartphones, and electric cars. When a battery is supplying electric power, its positive terminal is the cathode and its negative terminal is the anode. The terminal marked negative is the source of electrons that when connected to an external circuit will flow and deliver energy to an external device. 
 
@@ -100,7 +100,7 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
 
 4 https://www.flickr.com/photos/33504192@N00/6963535992
 
-5 https://www.firgelliauto.com/
+5 https://commons.wikimedia.org/wiki/File:12V_7.5_Ah_Lead_Acid_Battery.JPG
 
 6 https://commons.wikimedia.org/wiki/File:Final_render_pic_on_breadboard.png
 
