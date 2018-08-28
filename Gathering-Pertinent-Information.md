@@ -130,7 +130,7 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
 ## Surveys done:
 * Our team visited many shops in order to make a survey on different types of flower vases,shapes and designs.
 * Another online survey was made to know different kinds of patterns and designs such as zig-zag patterns, circular designs, symmetric patterns and wavy shapes.
-[Click here to view image](https://www.etsy.com/market/zigzag_vase)
+[6](https://www.etsy.com/market/zigzag_vase)
 * During our online survey we found out few videos on how are flower vases are manually painted and designed which is time consuming process and not precise.
 [Click here for video](https://youtu.be/FRhdBdPXS9c)
 
