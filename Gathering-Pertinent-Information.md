@@ -33,14 +33,14 @@ Fig.1 Prototype model [[3]](https://www.kickstarter.com/projects/938509544/eleks
 
 ## Brief about each component
 ### Stepper motor
-![](https://upload.wikimedia.org/wikipedia/commons/8/83/Nema_17_Stepper_Motor.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/320px-Nema_17_Stepper_Motor.jpg)
 Fig. 2 Stepper motor [[4]](https://www.flickr.com/photos/33504192@N00/6963535992)
 
 A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
 
 ### DC Battery
 ![](https://cdn.shopify.com/s/files/1/0615/2193/products/IMG_0897_1_947734c5-bab1-4971-b1e5-97cb20d74767.jpg?v=1495596106)
-Fig. 3 DC Battery [[5]](https://www.firgelliauto.com/)
+Fig. 3 DC Battery [[5]](### https://www.firgelliauto.com/)
 
 An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smartphones, and electric cars. When a battery is supplying electric power, its positive terminal is the cathode and its negative terminal is the anode. The terminal marked negative is the source of electrons that when connected to an external circuit will flow and deliver energy to an external device. 
 
@@ -72,7 +72,8 @@ Fig. 7 USB Cable [[9]](https://en.wikipedia.org/wiki/File:Amazon_Basics_USB_cabl
 USB (abbreviation of Universal Serial Bus) is an industry standard that establishes specifications for cables, connectors and protocols for connection, communication and power supply between personal computers and their peripheral devices.
 
 ### Matlab
-![](https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Matlab_Logo.png/267px-Matlab_Logo.png)
+
 Fig. 8 Matlab [[10]](https://en.m.wikipedia.org/wiki/File:Matlab_Logo.png)
 
 MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment and proprietary programming language developed by MathWorks. MATLAB allows matrix manipulations, plotting of functions and data, implementation of algorithms, creation of user interfaces, and interfacing with programs written in other languages, including C, C++, C#, Java, Fortran and Python.
