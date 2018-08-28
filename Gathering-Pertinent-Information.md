@@ -20,6 +20,10 @@ Fig.1 Prototype model [[3]](https://www.kickstarter.com/projects/938509544/eleks
 
   > EleksEgg is a compact, easy to use art robot that can draw on small spherical and egg-shaped objects. EleksEgg have. EleksEgg is a highly adjustable machine, designed to draw on all kinds of things that are normally "impossible" to print on. Not just eggs but Ping pong balls, golf balls, lacrosse balls, large marbles, stone balls, ball bearings, mini pumpkins, light bulbs, holiday ornaments and wine glasses are just some of the other items that have been drawn on. It can print on almost anything  that’s sturdy, spherical or ellipsoidal, will fit in the robot, and has a fairly smooth surface.
 
+## Some similar models:
+![](http://img.dxcdn.com/productimages/sku_916508426_1.jpg)
+Fig.2 Eggbot 
+
 ## DIY Projects:
 
 * [How to make a drawing robot.](https://youtu.be/PBkwgaEli7w)
