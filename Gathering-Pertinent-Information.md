@@ -180,9 +180,9 @@ https://www.robotshop.com/en/eggbot-robot-pro-kit.html
 17 EleksEgg CNC Drawing Machine. Retrieved from
 https://www.kickstarter.com/projects/938509544/eleksegg-cnc-drawing-machine
 
-20 Popular items for zigzag vase. Retrieved from
+18 Popular items for zigzag vase. Retrieved from
 https://www.etsy.com/market/zigzag_vase
 
-21 How to make beautiful flower vase|DIY flower vase painting. Retrieved from
+19 How to make beautiful flower vase|DIY flower vase painting. Retrieved from
 https://youtu.be/FRhdBdPXS9c
 
