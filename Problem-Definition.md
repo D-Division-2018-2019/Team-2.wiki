@@ -25,13 +25,15 @@ Sl.no|Questions like|Client's response|Achievement
 10.| What is the expected date for the installation of the robot?| 3 months from now|''
 11.| What other functions you expect to be included?| There should be a user interface for selection of designs|Functions
 12.|What must be the basic functioning of the device?| The device must draw,paint and design on cylindrical surfaces|''
-
+13.| How should the cylindrical object be placed for designing?| The device must hold the cylindrical object|''
 
 ## Literature survey
 Sl.no|Observations from Lit. survey|Requirements
 -----|-----------------------------|------------
 1.|Cylindrical objects and different shapes|The device must be able to hold all kinds of curved surfaced objects of various sizes
 2.|Designs and patterns|The device must be able to draw patterns like circular, zig-zag, lines, symmetrical patterns,etc.
+3.|Holding the cylindrical object| Cushioning must be done to prevent damage to the object.
+4.| Colouring pens|All colouring pens are not able to mark over glass. Permanent markers or some similar colours should be used.
 
 ### Client's major concerns
 Sl.no| Objective
