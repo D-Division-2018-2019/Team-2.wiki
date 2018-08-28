@@ -29,6 +29,7 @@ Fig.1 Prototype model [[3]](https://www.kickstarter.com/projects/938509544/eleks
 * [Adruino based bipolar bot.](https://atmelcorporation.wordpress.com/2015/01/23/the-arduino-based-bipolar-bot-can-draw-impressive-spirals/)[AxiDraw bot.](https://laughingsquid.com/the-axidraw-a-plotter-robot-that-writes-and-draws-with-a-variety-of-pens-and-markers/)
 * [Egg drawing bot.](https://youtu.be/3zsbW9qmZk4)
 * [Sine curve drawing bot](https://youtu.be/TrV7HvBwKBI)
+* [Eleksmaker eleksdraw.](https://youtu.be/OeswYL_EhH0)
 
 ## List of components required
  
