@@ -24,6 +24,12 @@ Fig.1 Prototype model [[3]](https://www.kickstarter.com/projects/938509544/eleks
 ![](http://img.dxcdn.com/productimages/sku_916508426_1.jpg)
 Fig.2 Eggbot [[11]](http://www.dx.com/p/GKTOOLS-GK-Egg-Draw-3-Egg-Drawing-Robot-CNC-Drawing-Machine-Egg-Writing-Robot-DIY-Education-Tool-EleksMaker-AXIDRAW-Eggbot-916508426 )
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9k8P0u8Ht3mXweAMUSTsHAUdX0Hnt772_vK4q3m2pKXKJhhS0EA)
+Fig.3 Ball designer bot [[12]](https://youtu.be/jdTpHMvSCL4)
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSBfRf1HDt4m8MVVZ5O8vlqvymw7IVeBtbUJl5fcHYyHGN2_L9jQ)
+Fig.4 Drawing on curved surface [[13]](http://sites.psu.edu/algotecton/2015/04/28/assignment-3-5-clarissa-dhaval/)
+
 ## DIY Projects:
 
 * [How to make a drawing robot.](https://youtu.be/PBkwgaEli7w)
@@ -136,6 +142,12 @@ https://www.kickstarter.com/projects/938509544/eleksegg-cnc-drawing-machine
 
 11 Egg drawing bot. Retrieved from
 http://www.dx.com/p/GKTOOLS-GK-Egg-Draw-3-Egg-Drawing-Robot-CNC-Drawing-Machine-Egg-Writing-Robot-DIY-Education-Tool-EleksMaker-AXIDRAW-Eggbot-916508426
+
+12 Ball designer bot. Retrieved from
+(https://youtu.be/jdTpHMvSCL4)
+
+13 Drawing on curved surfaces. Retrieved from
+http://sites.psu.edu/algotecton/2015/04/28/assignment-3-5-clarissa-dhaval/
 
 20 Popular items for zigzag vase. Retrieved from
 https://www.etsy.com/market/zigzag_vase
