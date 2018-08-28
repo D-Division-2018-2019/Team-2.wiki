@@ -75,4 +75,4 @@ It is to be prepared in 3 months, within the budget of Rs.3000 and the size must
 # Problem Definition
 `There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical`
 `objects like flower vase, bottle, glass, etc. which has a variety of designs, and draws designs with precision,which must be easy to use and must work even in power cuts.`
-`It is to be prepared in 3 months, within the budget of Rs.3000 and the size must be as big as a standard air conditioner, which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders.`
+`It is to be prepared in a span of 3 months, within the budget of Rs.3000 and the size must be as big as a standard air conditioner, which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders.`
