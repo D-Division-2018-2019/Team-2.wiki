@@ -37,6 +37,10 @@ Fig.4 Drawing on curved surface [[13]](http://sites.psu.edu/algotecton/2015/04/2
 
 Fig.5 Ball emoji drawing bot [[14]](https://www.flickr.com/photos/oskay/5078229713/)
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYo3MXbKELv-n2UwDfmlC4f9_Dp_rsXZTkGzTkY1dcJeU7VwNbSg)
+
+Fig.6 Tretron [[15]](https://www.evilmadscientist.com/2016/tennis-balls-in-the-eggbot/)
+
 ## DIY Projects:
 
 * [How to make a drawing robot.](https://youtu.be/PBkwgaEli7w)
@@ -158,6 +162,9 @@ http://sites.psu.edu/algotecton/2015/04/28/assignment-3-5-clarissa-dhaval/
  
 14 Ball emoji drawing bot. Retrieved from
 https://www.flickr.com/photos/oskay/5078229713/
+
+15 Tretron bot. Retrived from
+https://www.evilmadscientist.com/2016/tennis-balls-in-the-eggbot/
 
 20 Popular items for zigzag vase. Retrieved from
 https://www.etsy.com/market/zigzag_vase
