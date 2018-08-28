@@ -1,5 +1,5 @@
 # Problem Definition
-## Case Study
+## Introduction
 * **Need statement**- Cylindrical Drawing Robot.
 * **Designers**- Sharanbasav Hallur(403), Ranjeet Shingade(467), Omkar Chitragar(460), Shreyas Nanikar(413).
 * **Client**- Madhu Asundi.
