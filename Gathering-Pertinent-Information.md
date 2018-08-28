@@ -5,7 +5,7 @@ Today robots are widely used in many fields & disciplines. A robot is a machine,
 ## Pertinent information 
 Robots are also contributing in the field of art and craft, one among those is cylindrical drawing robot which can draw various styles and patterns on curved surfaces of cylindrical objects, such as objects like flower vase, bottles, glass, etc. These robots are mostly useful in painting & decorating cylindrical objects which is time saving and can draw exact patterns on curved surface with more precision as compared to human work. This robot can draw various patterns of our desire without any signs of mistake.The designs/patterns is fed to the cylindrical drawing robot through a computer application.
 
-## Prototype Model Image:
+## Prototype Model Image:[3](https://www.kickstarter.com/projects/938509544/eleksegg-cnc-drawing-machine)
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvg40v_ncRLFkxsoxLfZf7ypIiSKpd520hPMzFd3C5PpYenbBjpA)
 
 * Presently there are some similar robots which can draw on curved surfaces for example:
@@ -31,7 +31,7 @@ Robots are also contributing in the field of art and craft, one among those is c
 | 10  | Servos| Rotational purpose|https://youtu.be/LXURLvga8bQ
 
 ## Brief about each component
-### Stepper motor
+### Stepper motor[4](https://www.flickr.com/photos/33504192@N00/6963535992)
 ![](https://upload.wikimedia.org/wikipedia/commons/8/83/Nema_17_Stepper_Motor.jpg)
 A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
 
@@ -68,3 +68,7 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
 1 https://youtu.be/LXURLvga8bQ
 
 2 https://youtu.be/E9p_zA0w-XM
+
+3 https://www.kickstarter.com/projects/938509544/eleksegg-cnc-drawing-machine
+
+4 https://www.flickr.com/photos/33504192@N00/6963535992
