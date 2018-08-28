@@ -30,27 +30,27 @@ Sl.no|Questions like|Client's response|Achievement
 Sl.no| Objective
 -----|----------
 1.| Ease of usage
-2.| Variation in designs
+2.| Variety in designs
 3.| Precision
 4.| Battery capacity
 
 ## Pair wise comparison chart(PCC)
-Objectives|Ease of usage|Variation in design|Precision|Battery backup|Score
+Objectives|Ease of usage|Variety in design|Precision|Battery backup|Score
 ----------|-------------|-----------|---------|--------------|-----
 **Ease of usage**|****|0|0|1|1
-**Variation in design**|1|****|1|1|3
+**Variety in design**|1|****|1|1|3
 **Precision**|1|0|****|1|2
 **Battery backup**|0|0|0|****|0
 
 ### Rank wise objective list
-1. Variation in design
+1. Variety in design
 2. Precision
 3. Ease of usage
 4. Battery backup
 
 ## Definition v.1
 There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical
-objects like flower vase, bottle, glass, etc. which is easy to use and portable. It must draw designs with precision and must work even in power cuts.
+objects like flower vase, bottle, glass, etc. which has a variety of designs, and draws designs with precision,which must be easy to use and must work even in power cuts.
 
 ### constraints 
 * Time limit- 3 months from now
@@ -59,7 +59,8 @@ objects like flower vase, bottle, glass, etc. which is easy to use and portable.
 
 ## Definition v.2
 There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical
-objects like flower vase, bottle, glass, etc. which is easy to use and portable. It must draw designs with precision and must work even in power cuts. It is to be prepared in 3 months within the budget of Rs.3000 and the size must be as big as a standard air conditioner.
+objects like flower vase, bottle, glass, etc. which has a variety of designs, and draws designs with precision,which must be easy to use and must work even in power cuts.
+It is to be prepared in 3 months, within the budget of Rs.3000 and the size must be as big as a standard air conditioner.
 
 ### Functions
 * User interface for selection of designs
@@ -67,9 +68,11 @@ objects like flower vase, bottle, glass, etc. which is easy to use and portable.
 
 ## Definition v.3
 There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical
-objects like flower vase, bottle, glass, etc. which is easy to use and portable. It must draw designs with precision and must work even in power cuts. It is to be prepared in 3 months, within the budget of Rs.3000 and the size must be as big as a standard air conditioner , which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders.
+objects like flower vase, bottle, glass, etc. which has a variety of designs, and draws designs with precision,which must be easy to use and must work even in power cuts.
+It is to be prepared in 3 months, within the budget of Rs.3000 and the size must be as big as a standard air conditioner, which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders.
 
 
 # Problem Definition
 `There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical`
-`objects like flower vase, bottle, glass, etc. which is easy to use and portable. It must draw designs with precision and must work even in power cuts. It is to be prepared in 3 months ,within the budget of Rs.3000 and the size must be as big as a standard air conditioner , which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders.`
+`objects like flower vase, bottle, glass, etc. which has a variety of designs, and draws designs with precision,which must be easy to use and must work even in power cuts.`
+`It is to be prepared in 3 months, within the budget of Rs.3000 and the size must be as big as a standard air conditioner, which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders.`
