@@ -80,10 +80,10 @@ It is to be prepared in a span of 3 months, within the budget of Rs.3000 and the
 ## Definition v.3
 There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical
 objects like flower vase, bottle, glass, etc. which has a variety of designs like circular, zig-zag, symmetrical patterns   and designs with precision,which must be easy to use and has a battery of 12 Volts to work in power cuts.
-It is to be prepared in a span of 3 months, within the budget of Rs.3000 and the size must not be bigger than 1 cu.ft. , which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders, which is held by the robot.
+It is to be prepared in a span of 3 months, within the budget of Rs.3000 and the size must not be bigger than 1 cu.ft. , which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders, which is held by the robot with proper cushioning.
 
 
 # Problem Definition
 `There is a need of a cylindrical drawing robot that creates styles and patterns on cylindrical`
 `objects like flower vase, bottle, glass, etc. which has a variety of designs like circular, zig-zag, symmetrical patterns and designs with precision,which must be easy to use and has a battery of 12 Volts to work in power cuts.`
-`It is to be prepared in a span of 3 months, within the budget of Rs.3000 and the size must not be bigger than 1 cu.ft. , which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders, which is held by the robot.`
+`It is to be prepared in a span of 3 months, within the budget of Rs.3000 and the size must not be bigger than 1 cu.ft. , which has a user interface for selection of the design on the curved surfaces like sphere, cone and cylinders, which is held by the robot with proper cushioning.`
