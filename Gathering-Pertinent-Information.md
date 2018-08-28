@@ -17,18 +17,17 @@ Robots are also contributing in the field of art and craft, one among those is c
 
 ## List of components required
  
-|Sl.NO| Components|Mechanism|Link for more information|
-|-----|----------|---------|-----------------------|
-| 1   | Stepper motor| Rotates the cylindrical object in steps |https://youtu.be/eyqwLiowZiU
-| 2   | 12V DC Battery|Provides the device with current|https://youtu.be/JQfDd2YEA6M
-| 3   | Breadboard| Gives an easy circuiting way|https://youtu.be/k9jcHB9tWko
-| 4   | Ball bearing| Reduces friction,helps in rotation|https://youtu.be/RihQOUNsN9c
-| 5   | Pen Holder (Clothespin)| Holds the pen for design
-| 6   | Arduino uno|It is the microprocessor,graphics processing unit|https://youtu.be/fWfhj0s5cqs
-| 7   | USB Cable| Used for connections|https://youtu.be/k7ts3ssKVdQ https://youtu.be/GMck43vslcU
-| 8   | Arduino IDE|...|https://youtu.be/nbD_V4QtNvY
-| 9   | Matlab (with Arduino IO)| Used for programming the device|https://youtu.be/cLOdKEkuma0
-| 10  | Servos| Rotational purpose|https://youtu.be/LXURLvga8bQ
+|Sl.NO| Components|Mechanism|Price|Link for more information|
+|-----|----------|---------|------|-----------------------|
+| 1   | Stepper motor| Rotates the cylindrical object in steps |250|https://youtu.be/eyqwLiowZiU
+| 2   | 12V DC Battery|Provides the device with current|800|https://youtu.be/JQfDd2YEA6M
+| 3   | Breadboard| Gives an easy circuiting way|50|https://youtu.be/k9jcHB9tWko
+| 4   | Ball bearing| Reduces friction,helps in rotation|40|https://youtu.be/RihQOUNsN9c
+| 5   | Pen Holder (Clothespin)| Holds the pen for design|20|
+| 6   | Arduino uno|It is the microprocessor,graphics processing unit|800|https://youtu.be/fWfhj0s5cqs
+| 7   | USB Cable| Used for connections|100|https://youtu.be/k7ts3ssKVdQ https://youtu.be/GMck43vslcU
+| 8   | Arduino IDE|...|...|https://youtu.be/nbD_V4QtNvY
+| 9   | Matlab (with Arduino IO)| Used for programming the device|...|https://youtu.be/cLOdKEkuma0
 
 ## Brief about each component
 ### Stepper motor[4](https://www.flickr.com/photos/33504192@N00/6963535992)
