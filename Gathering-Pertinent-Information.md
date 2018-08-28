@@ -35,7 +35,7 @@ Robots are also contributing in the field of art and craft, one among those is c
 ![](https://upload.wikimedia.org/wikipedia/commons/8/83/Nema_17_Stepper_Motor.jpg)
 A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
 
-### DC Battery
+### DC Battery[5](https://www.firgelliauto.com/)
 ![](https://cdn.shopify.com/s/files/1/0615/2193/products/IMG_0897_1_947734c5-bab1-4971-b1e5-97cb20d74767.jpg?v=1495596106)
 An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smartphones, and electric cars. When a battery is supplying electric power, its positive terminal is the cathode and its negative terminal is the anode. The terminal marked negative is the source of electrons that when connected to an external circuit will flow and deliver energy to an external device. 
 
@@ -72,3 +72,5 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
 3 https://www.kickstarter.com/projects/938509544/eleksegg-cnc-drawing-machine
 
 4 https://www.flickr.com/photos/33504192@N00/6963535992
+
+5 https://www.firgelliauto.com/
