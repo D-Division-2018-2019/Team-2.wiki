@@ -34,24 +34,28 @@ Fig.1 Prototype model [[3]](https://www.kickstarter.com/projects/938509544/eleks
 ## Brief about each component
 ### Stepper motor
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nema_17_Stepper_Motor.jpg/320px-Nema_17_Stepper_Motor.jpg)
+
 Fig. 2 Stepper motor [[4]](https://www.flickr.com/photos/33504192@N00/6963535992)
 
 A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
 
 ### DC Battery
 ![](https://cdn.shopify.com/s/files/1/0615/2193/products/IMG_0897_1_947734c5-bab1-4971-b1e5-97cb20d74767.jpg?v=1495596106)
+
 Fig. 3 DC Battery [[5]](### https://www.firgelliauto.com/)
 
 An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smartphones, and electric cars. When a battery is supplying electric power, its positive terminal is the cathode and its negative terminal is the anode. The terminal marked negative is the source of electrons that when connected to an external circuit will flow and deliver energy to an external device. 
 
 ### Breadboard
-![](https://upload.wikimedia.org/wikipedia/commons/5/5a/Final_render_pic_on_breadboard.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Final_render_pic_on_breadboard.png/320px-Final_render_pic_on_breadboard.png)
+
 Fig. 4 Breadboard [[6]](https://commons.wikimedia.org/wiki/File:Final_render_pic_on_breadboard.png)
 
 A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread. In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these. Because the solderless breadboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboards are also popular with students and in technological education. Older breadboard types did not have this property. 
 
 ### Ball bearing
 ![](https://upload.wikimedia.org/wikipedia/commons/c/cd/Angular_Contact_Ball_Bearing.jpg)
+
 Fig. 5 Ball bearing [[7]](https://commons.wikimedia.org/wiki/File:Angular_Contact_Ball_Bearing.jpg)
 
 A ball bearing is a type of rolling-element bearing that uses balls to maintain the separation between the bearing races.
@@ -60,13 +64,15 @@ The purpose of a ball bearing is to reduce rotational friction and support radia
 
 
 ### Adruino UNO
-![](https://upload.wikimedia.org/wikipedia/commons/7/71/Arduino-uno-perspective-transparent.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Arduino-uno-perspective-transparent.png/273px-Arduino-uno-perspective-transparent.png)
+
 Fig. 6 Adruino UNO [[8]](https://commons.wikimedia.org/wiki/File:Arduino-uno-perspective-transparent.png)
 
 The Arduino UNO is a widely used open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits.
 
 ### USB cable
-![](https://upload.wikimedia.org/wikipedia/commons/5/5c/Amazon_Basics_USB_cable.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Amazon_Basics_USB_cable.jpg/320px-Amazon_Basics_USB_cable.jpg)
+
 Fig. 7 USB Cable [[9]](https://en.wikipedia.org/wiki/File:Amazon_Basics_USB_cable.jpg)
 
 USB (abbreviation of Universal Serial Bus) is an industry standard that establishes specifications for cables, connectors and protocols for connection, communication and power supply between personal computers and their peripheral devices.
