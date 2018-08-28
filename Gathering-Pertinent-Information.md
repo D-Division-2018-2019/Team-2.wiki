@@ -143,23 +143,29 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
 2 Eleksmaker EleksEgg Egg Drawing Robot CNC Drawing Machine DIY Education.(Feb 20,2017). Retrieved from
 https://youtu.be/E9p_zA0w-XM
 
-3 
-EleksEgg CNC Drawing Machine. Retrieved from
+3 EleksEgg CNC Drawing Machine. Retrieved from
 https://www.kickstarter.com/projects/938509544/eleksegg-cnc-drawing-machine
 
-4 https://www.flickr.com/photos/33504192@N00/6963535992
+4 Stepper motor. Retrieved from 
+https://www.flickr.com/photos/33504192@N00/6963535992
 
-5 https://commons.wikimedia.org/wiki/File:12V_7.5_Ah_Lead_Acid_Battery.JPG
+5 DC Battery. Retrieved from
+https://commons.wikimedia.org/wiki/File:12V_7.5_Ah_Lead_Acid_Battery.JPG
 
-6 https://commons.wikimedia.org/wiki/File:Final_render_pic_on_breadboard.png
+6 Breadboard. Retrieved from
+https://commons.wikimedia.org/wiki/File:Final_render_pic_on_breadboard.png
 
-7 https://commons.wikimedia.org/wiki/File:Angular_Contact_Ball_Bearing.jpg
+7 Ball Bearing. Retrieved from
+https://commons.wikimedia.org/wiki/File:Angular_Contact_Ball_Bearing.jpg
 
-8 https://commons.wikimedia.org/wiki/File:Arduino-uno-perspective-transparent.png
+8 Ardunino uno. Retrieved from
+https://commons.wikimedia.org/wiki/File:Arduino-uno-perspective-transparent.png
 
-9 https://en.wikipedia.org/wiki/File:Amazon_Basics_USB_cable.jpg
+9 USB cable. Retrieved from
+https://en.wikipedia.org/wiki/File:Amazon_Basics_USB_cable.jpg
 
-10 https://en.m.wikipedia.org/wiki/File:Matlab_Logo.png
+10 Matlab info. Retrieved from
+https://en.m.wikipedia.org/wiki/File:Matlab_Logo.png
 
 11 Egg drawing bot. Retrieved from
 http://www.dx.com/p/GKTOOLS-GK-Egg-Draw-3-Egg-Drawing-Robot-CNC-Drawing-Machine-Egg-Writing-Robot-DIY-Education-Tool-EleksMaker-AXIDRAW-Eggbot-916508426
