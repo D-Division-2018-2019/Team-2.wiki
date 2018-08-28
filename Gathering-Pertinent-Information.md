@@ -89,14 +89,18 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
 * Another online survey was made to know different kinds of patterns and designs such as zig-zag patterns, circular designs, symmetric patterns and wavy shapes.
 [6](https://www.etsy.com/market/zigzag_vase)
 * During our online survey we found out few videos on how are flower vases are manually painted and designed which is time consuming process and not precise.
- https://youtu.be/FRhdBdPXS9c
+[Click here for video] (https://youtu.be/FRhdBdPXS9c)
 
 ## References
-1 https://youtu.be/LXURLvga8bQ
 
-2 https://youtu.be/E9p_zA0w-XM
+1 JANOME- Desktop robot drawing  on a curved surface. (Sep 12,2016). Retrieved from https://youtu.be/LXURLvga8bQ
 
-3 https://www.kickstarter.com/projects/938509544/eleksegg-cnc-drawing-machine
+2 Eleksmaker EleksEgg Egg Drawing Robot CNC Drawing Machine DIY Education.(Feb 20,2017). Retrieved from
+https://youtu.be/E9p_zA0w-XM
+
+3 
+EleksEgg CNC Drawing Machine. Retrieved from
+https://www.kickstarter.com/projects/938509544/eleksegg-cnc-drawing-machine
 
 4 https://www.flickr.com/photos/33504192@N00/6963535992
 
@@ -111,4 +115,6 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
 9 https://en.wikipedia.org/wiki/File:Amazon_Basics_USB_cable.jpg
 
 10 https://en.m.wikipedia.org/wiki/File:Matlab_Logo.png
-20 https://www.etsy.com/market/zigzag_vase
+
+20 Popular items for zig-zag vase. Retrieved from
+https://www.etsy.com/market/zigzag_vase
