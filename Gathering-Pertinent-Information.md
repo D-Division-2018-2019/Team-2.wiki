@@ -89,7 +89,7 @@ MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment a
 * Another online survey was made to know different kinds of patterns and designs such as zig-zag patterns, circular designs, symmetric patterns and wavy shapes.
 [6](https://www.etsy.com/market/zigzag_vase)
 * During our online survey we found out few videos on how are flower vases are manually painted and designed which is time consuming process and not precise.
-[Click here for video] (https://youtu.be/FRhdBdPXS9c)
+[Click here for video](https://youtu.be/FRhdBdPXS9c)
 
 ## References
 
@@ -116,5 +116,9 @@ https://www.kickstarter.com/projects/938509544/eleksegg-cnc-drawing-machine
 
 10 https://en.m.wikipedia.org/wiki/File:Matlab_Logo.png
 
-20 Popular items for zig-zag vase. Retrieved from
+20 Popular items for zigzag vase. Retrieved from
 https://www.etsy.com/market/zigzag_vase
+
+21 How to make beautiful flower vase|DIY flower vase painting. Retrieved from
+https://youtu.be/FRhdBdPXS9c
+
