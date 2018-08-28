@@ -21,31 +21,34 @@ Fig.1 Prototype model [[3]](https://www.kickstarter.com/projects/938509544/eleks
   > EleksEgg is a compact, easy to use art robot that can draw on small spherical and egg-shaped objects. EleksEgg have. EleksEgg is a highly adjustable machine, designed to draw on all kinds of things that are normally "impossible" to print on. Not just eggs but Ping pong balls, golf balls, lacrosse balls, large marbles, stone balls, ball bearings, mini pumpkins, light bulbs, holiday ornaments and wine glasses are just some of the other items that have been drawn on. It can print on almost anything  that’s sturdy, spherical or ellipsoidal, will fit in the robot, and has a fairly smooth surface.
 
 ## Some similar models:
-![](http://img.dxcdn.com/productimages/sku_916508426_1.jpg)
+
+
+![](http://img.dxcdn.com/productimages/sku_916508426_1.jpg) 
 
 Fig.2 Eggbot [[11]](http://www.dx.com/p/GKTOOLS-GK-Egg-Draw-3-Egg-Drawing-Robot-CNC-Drawing-Machine-Egg-Writing-Robot-DIY-Education-Tool-EleksMaker-AXIDRAW-Eggbot-916508426 )
-
+__________________________________________________________________________________________________________________________
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9k8P0u8Ht3mXweAMUSTsHAUdX0Hnt772_vK4q3m2pKXKJhhS0EA)
 
 Fig.3 Ball designer bot [[12]](https://youtu.be/jdTpHMvSCL4)
+__________________________________________________________________________________________________________________________
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSBfRf1HDt4m8MVVZ5O8vlqvymw7IVeBtbUJl5fcHYyHGN2_L9jQ)
 
 Fig.4 Drawing on curved surface [[13]](http://sites.psu.edu/algotecton/2015/04/28/assignment-3-5-clarissa-dhaval/)
-
+__________________________________________________________________________________________________________________________
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcosPnjR--WWYeqAb0ZHKoi_9JXCOl6Usb2nFU6E5yBR-FBIAy)
 
 Fig.5 Ball emoji drawing bot [[14]](https://www.flickr.com/photos/oskay/5078229713/)
-
+__________________________________________________________________________________________________________________________
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYo3MXbKELv-n2UwDfmlC4f9_Dp_rsXZTkGzTkY1dcJeU7VwNbSg)
 
 Fig.6 Tretron [[15]](https://www.evilmadscientist.com/2016/tennis-balls-in-the-eggbot/)
-
+__________________________________________________________________________________________________________________________
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRH6MoX5AgSN7tV9R68VA1Ow5stWfbrIXuJDgttnLZYZIZ1VUx2Ug)
 
 Fig.7 Eggbot robot pro [[16]](https://www.robotshop.com/en/eggbot-robot-pro-kit.html)
 
-
+__________________________________________________________________________________________________________________________
 
 
 ## DIY Projects:
