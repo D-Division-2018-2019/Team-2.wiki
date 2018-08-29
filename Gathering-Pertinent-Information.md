@@ -185,9 +185,9 @@ https://www.evilmadscientist.com/2016/tennis-balls-in-the-eggbot/
 16 Eggbot robot pro. Ritrieved from
 https://www.robotshop.com/en/eggbot-robot-pro-kit.html
 
-18 Popular items for zigzag vase. Retrieved from
+17 Popular items for zigzag vase. Retrieved from
 https://www.etsy.com/market/zigzag_vase
 
-19 How to make beautiful flower vase|DIY flower vase painting. Retrieved from
+18 How to make beautiful flower vase|DIY flower vase painting. Retrieved from
 https://youtu.be/FRhdBdPXS9c
 
