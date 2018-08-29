@@ -64,7 +64,7 @@ ________________________________________________________________________________
 
 ## List of components required
  
-|Sl.NO| Components|Mechanism|Price(in Rs.)|Link for more information|
+|Sl.NO| Components|Mechanism|Online Price(in Rs.)|Link for more information|
 |-----|----------|---------|----------|-----------------------|
 | 1   | Stepper motor| Rotates the cylindrical object in steps |250|https://youtu.be/eyqwLiowZiU
 | 2   | 12V DC Battery|Provides the device with current|800|https://youtu.be/JQfDd2YEA6M
