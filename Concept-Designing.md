@@ -72,5 +72,5 @@ Steps|User actions|Robot actions|
 |Indicatiion | Visual display | Sound | Buzzer | |
 |Drawing tool| Ink ![](http://www.razorbladeproducts.com/xcart/files/images/tattoo/INK-FUT-1_sm.jpg)| Pencil ![](http://web.tradekorea.com/product/695/894695_02/Colored%20Pencil-4.jpg)| Paint ![](http://images.freeimages.com/images/premium/large-thumbs/3273/32735948-watercolor-and-paint-brush.jpg)| Wax colours ![](http://www.freeimages.co.uk/galleries/home/playroom/thumbs/colorful_wax_crayons.jpg)|
 | Movement of object | Step rotation ![](https://images-na.ssl-images-amazon.com/images/I/51w6kNobNCL._AC_UL160_SR160,160_.jpg)| Uniform rotation ![](https://d177fuk0fo5wn3.cloudfront.net/images/thumbnails/180/170/detailed/2/custon_motor_200w_3000_RPM.jpg?t=1467090857)| Static | |
-|Holding object | Rubber grip | Cushion hold | Metallic hold | Suction hold |
+|Holding object | Rubber grip ![](https://images-na.ssl-images-amazon.com/images/I/61ZFRpOR9KL._AC_UL160_SR160,160_.jpg)| Cushion hold | Metallic hold | Suction hold |
 | Movement of drawing tool| Step rotation ![](https://images-na.ssl-images-amazon.com/images/I/51w6kNobNCL._AC_UL160_SR160,160_.jpg)| Uniform rotation ![](https://d177fuk0fo5wn3.cloudfront.net/images/thumbnails/180/170/detailed/2/custon_motor_200w_3000_RPM.jpg?t=1467090857)| Static | |
