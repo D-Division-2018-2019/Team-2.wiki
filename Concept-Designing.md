@@ -11,7 +11,22 @@ There is a need of a cylindrical drawing robot that creates styles and patterns 
 
 ![use case](https://user-images.githubusercontent.com/42511598/45215303-b2e7d880-b2ba-11e8-8389-ea0b48731b8e.PNG)
     Fig 2. Use case diagram
-## Use case: 
+
+#  Use cases identified:
+* Turn on
+* Hold
+* Display
+* Read user input
+* Draw
+* Turn off
+
+## Use case:Turn on
+Steps|User actions|Robot actions|
+-----|------------|-------------|
+1|Turn on the device||
+2||Supply power to all the electronic components|
+
+## Use case:Hold/Display
 Steps|User actions|Robot actions|
 -----|------------|-------------|
 1||Indication for insertion of cylindrical object|
@@ -20,14 +35,29 @@ Steps|User actions|Robot actions|
 4||Indication for insertion of drawing tool |
 5|Load drawing tool||
 6||Accept drawing tool|
-7||Indicate ready for drawing|
-8||Indicate to enter choice for design|
-9|Enter pattern/design choice||
-10||Read pattern choice|
-11||Send pattern data to drawing section|
-12||Draw on the cylindrical object|
-13||Notify completion of drawing|
-14|Unload the designed cylindrical object||
+
+## Use case:Read user input
+Steps|User actions|Robot actions|
+-----|------------|-------------|
+1||Indicate ready for drawing|
+2||Indicate to enter choice for design|
+3|Enter pattern/design choice||
+4||Read pattern choice|
+
+
+## Use case:Draw
+Steps|User actions|Robot actions|
+-----|------------|-------------|
+1||Send pattern data to drawing section|
+2||Draw on the cylindrical object|
+3||Notify completion of drawing|
+4|Unload the designed cylindrical object||
+
+## Use case:Turn off
+Steps|User actions|Robot actions|
+-----|------------|-------------|
+1|Turn off the device||
+
 
 # Glass box diagram:
 
