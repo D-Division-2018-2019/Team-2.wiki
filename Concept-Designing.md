@@ -18,7 +18,8 @@ There is a need of a cylindrical drawing robot that creates styles and patterns 
     Fig 3. Glass box diagram
 
 ## Morphological Chart:
-
+|Functions| Mean 1 | Mean 2 | Mean 3 | Mean 4 |
+|---------|--------|--------|--------|--------|
 | Source of power | Battery ![](http://www.thebatteryguys.co.uk/37-home_default/everstart-53518.jpg)| Electricity ![](https://overnightessay.com/blog/wp-content/uploads/overnightessay.com/2009/02/essay-on-electricity.png)| Solar cell ![](https://www.xump.com/images/products/OWI-Solar-Cell-Battery-150A.jpg)| |
 | Data input | Computer ![](https://findicons.com/files/icons/315/hydropro_v2/128/my_computer.png)| Mobile ![](https://ss7.vzw.com/is/image/VerizonWireless/shelf-icon-smartphone-265h?&hei=120&wid=98)| Tablet ![](http://p.globalsources.com/IMAGES/PDT/S1132059524/Industrial-tablet.jpg)| |
 |Indicatiion | Visual display | Sound | Buzzer | |
