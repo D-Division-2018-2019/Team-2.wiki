@@ -5,10 +5,7 @@ Today robots are widely used in many fields & disciplines. A robot is a machine,
 ## Pertinent information 
 Robots are also contributing in the field of art and craft, one among those is cylindrical drawing robot which can draw various styles and patterns on curved surfaces of cylindrical objects, such as objects like flower vase, bottles, glass, etc. These robots are mostly useful in painting & decorating cylindrical objects which is time saving and can draw exact patterns on curved surface with more precision as compared to human work. This robot can draw various patterns of our desire without any signs of mistake.The designs/patterns is fed to the cylindrical drawing robot through a computer application.
 
-## Prototype Model Image:
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvg40v_ncRLFkxsoxLfZf7ypIiSKpd520hPMzFd3C5PpYenbBjpA)
-
-Fig.1 Prototype model [[3]](https://www.kickstarter.com/projects/938509544/eleksegg-cnc-drawing-machine)
+## Some similar robots:
 
 * Presently there are some similar robots which can draw on curved surfaces for example:
 
@@ -21,7 +18,10 @@ Fig.1 Prototype model [[3]](https://www.kickstarter.com/projects/938509544/eleks
   > EleksEgg is a compact, easy to use art robot that can draw on small spherical and egg-shaped objects. EleksEgg have. EleksEgg is a highly adjustable machine, designed to draw on all kinds of things that are normally "impossible" to print on. Not just eggs but Ping pong balls, golf balls, lacrosse balls, large marbles, stone balls, ball bearings, mini pumpkins, light bulbs, holiday ornaments and wine glasses are just some of the other items that have been drawn on. It can print on almost anything  that’s sturdy, spherical or ellipsoidal, will fit in the robot, and has a fairly smooth surface.
 
 ## Some similar models:
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvg40v_ncRLFkxsoxLfZf7ypIiSKpd520hPMzFd3C5PpYenbBjpA)
 
+Fig.1 Prototype model [[3]](https://www.kickstarter.com/projects/938509544/eleksegg-cnc-drawing-machine)
+__________________________________________________________________________________________________________________________
 
 ![](http://img.dxcdn.com/productimages/sku_916508426_1.jpg) 
 
