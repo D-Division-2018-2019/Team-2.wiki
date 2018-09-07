@@ -19,14 +19,10 @@ There is a need of a cylindrical drawing robot that creates styles and patterns 
 
 ## Morphological Chart:
 
-|Functions| Mean 1| Mean 2| Mean 3| Mean 4|
-|---------|-------|-------|-------|-------|
-| Source of power | Battery | Electricity | Solar cell | |
-| Data input | Computer | Mobile | Tablet | |
+| Source of power | Battery ![](http://www.thebatteryguys.co.uk/37-home_default/everstart-53518.jpg)| Electricity ![](https://overnightessay.com/blog/wp-content/uploads/overnightessay.com/2009/02/essay-on-electricity.png)| Solar cell ![](https://www.xump.com/images/products/OWI-Solar-Cell-Battery-150A.jpg)| |
+| Data input | Computer ![](https://findicons.com/files/icons/315/hydropro_v2/128/my_computer.png)| Mobile ![](https://ss7.vzw.com/is/image/VerizonWireless/shelf-icon-smartphone-265h?&hei=120&wid=98)| Tablet ![](http://p.globalsources.com/IMAGES/PDT/S1132059524/Industrial-tablet.jpg)| |
 |Indicatiion | Visual display | Sound | Buzzer | |
 |Drawing tool| Ink | Pencil | Paint | Wax colours |
-| Movement of object | Step rotation | Uniform rotation | Static | |
+| Movement of object | Step rotation ![](https://images-na.ssl-images-amazon.com/images/I/51w6kNobNCL._AC_UL160_SR160,160_.jpg)| Uniform rotation ![](https://d177fuk0fo5wn3.cloudfront.net/images/thumbnails/180/170/detailed/2/custon_motor_200w_3000_RPM.jpg?t=1467090857)| Static | |
 |Holding object | Rubber grip | Cushion hold | Metallic hold | Suction hold |
-| Movement of drawing tool| Step rotation | Uniform rotation | Static | |
-
-
+| Movement of drawing tool| Step rotation ![](https://images-na.ssl-images-amazon.com/images/I/51w6kNobNCL._AC_UL160_SR160,160_.jpg)| Uniform rotation ![](https://d177fuk0fo5wn3.cloudfront.net/images/thumbnails/180/170/detailed/2/custon_motor_200w_3000_RPM.jpg?t=1467090857)| Static | |
