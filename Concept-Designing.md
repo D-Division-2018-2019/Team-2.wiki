@@ -40,7 +40,7 @@ Steps|User actions|Robot actions|
 Steps|User actions|Robot actions|
 -----|------------|-------------|
 1||Indicate ready for drawing|
-2||Indicate to enter choice for design|
+2||Indicate to enter choice of design|
 3|Enter pattern/design choice||
 4||Read pattern choice|
 
