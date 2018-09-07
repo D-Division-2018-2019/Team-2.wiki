@@ -26,7 +26,7 @@ There is a need of a cylindrical drawing robot that creates styles and patterns 
 |Indicatiion | Visual display | Sound | Buzzer | |
 |Drawing tool| Ink | Pencil | Paint | Wax colours |
 | Movement of object | Step rotation | Uniform rotation | Static | |
-|Holding object | Rubber grip | Cushion hold | Metallic hold | |
+|Holding object | Rubber grip | Cushion hold | Metallic hold | Suction hold |
 | Movement of drawing tool| Step rotation | Uniform rotation | Static | |
 
 
