@@ -13,18 +13,19 @@ There is a need of a cylindrical drawing robot that creates styles and patterns 
     Fig 2. Use case diagram
 
 #  Use cases identified:
-* Turn on
-* Hold
-* Display
+* Turn on/off
+* Hold object and drawing tool
 * Read user input
-* Draw
-* Turn off
+* Draw pattern
 
-## Use case:Turn on
+
+## Use case:Turn on/off
 Steps|User actions|Robot actions|
 -----|------------|-------------|
 1|Turn on the device||
 2||Supply power to all the electronic components|
+3|Turn off the device||
+4||Cut power supply from all the electronic components|
 
 ## Use case:Hold/Display
 Steps|User actions|Robot actions|
