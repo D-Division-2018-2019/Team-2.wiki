@@ -44,20 +44,15 @@ Steps|User actions|Robot actions|
 2||Indicate to enter choice of design|
 3|Enter pattern/design choice||
 4||Read pattern choice|
+5||Send pattern data to drawing section|
 
 
 ## Use case:Draw
 Steps|User actions|Robot actions|
 -----|------------|-------------|
-1||Send pattern data to drawing section|
-2||Draw on the cylindrical object|
-3||Notify completion of drawing|
-4|Unload the designed cylindrical object||
-
-## Use case:Turn off
-Steps|User actions|Robot actions|
------|------------|-------------|
-1|Turn off the device||
+1||Draw on the cylindrical object|
+2||Notify completion of drawing|
+3|Unload the designed cylindrical object||
 
 
 # Glass box diagram:
