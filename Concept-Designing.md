@@ -109,8 +109,8 @@ Steps|User actions|Robot actions|
 ![picsart_09-08-08 48 42](https://user-images.githubusercontent.com/42635556/45249795-4f09f200-b344-11e8-80fe-d29f4c7c3663.jpg)
 
 * Metallic hold for the cylindrical object
-* Cylindrical object is static and is placed vertically
+* Cylindrical object is placed vertically and moves up and down
 * Drawing tool moves in sliding motion 
-* The whole drawing arm rotates uniformally
+* The whole drawing arm rotates uniformly
 * Works on battery/electricity as well as solar energy
 * Drawing tool can be replaced
