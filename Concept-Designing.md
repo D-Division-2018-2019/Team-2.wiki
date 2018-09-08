@@ -80,7 +80,7 @@ Steps|User actions|Robot actions|
 
 ## Design model 1:
 ![picsart_09-07-11 23 58](https://user-images.githubusercontent.com/42635556/45249514-216e7a00-b33f-11e8-9911-0ebc166bb882.jpg)
-* Cushion hold
+* Cushion hold for the cylindrical object
 * Cylindrical object moves in uniform rotation and is placed horizontally
 * Drawing tool moves in step rotation
 * Works on battery as well as electricity
@@ -88,7 +88,7 @@ Steps|User actions|Robot actions|
 
 ## Design model 2:
 ![picsart_09-07-11 24 22](https://user-images.githubusercontent.com/42635556/45249515-216e7a00-b33f-11e8-999d-9b33bdc3e0c9.jpg)
-* Rubber grip hold
+* Rubber grip hold for the cylindrical object
 * Cylindrical object moves in uniform rotation and is placed vertically
 * Drawing tool moves in up and down sliding motion
 * Works on battery as well as electricity
@@ -98,7 +98,7 @@ Steps|User actions|Robot actions|
 
 ## Design model 3:
 ![picsart_09-07-11 25 16](https://user-images.githubusercontent.com/42635556/45249516-216e7a00-b33f-11e8-988e-bab74d71a6bd.jpg)
-* Suction hold
+* Suction hold for the cylindrical object
 * Cylindrical object moves in uniform rotation and is placed horizontally
 * Drawing tool is static
 * Pores present on the drawing tool sprays ink/paint on the cylindrical object
@@ -107,9 +107,9 @@ Steps|User actions|Robot actions|
 
 ##  Design model 4:
 ![picsart_09-07-11 25 49](https://user-images.githubusercontent.com/42635556/45249547-c0937180-b33f-11e8-951e-cea491539971.jpg)
-* Metallic hold
+* Metallic hold for the cylindrical object
 * Cylindrical object is static and is placed vertically
 * Drawing tool moves in sliding motion 
 * The whole drawing arm rotates uniformally
-* Works on battery as well as electricity
+* Works on battery/electricity as well as solar energy
 * Drawing tool can be replaced
