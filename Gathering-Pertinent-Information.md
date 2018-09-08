@@ -62,7 +62,7 @@ ________________________________________________________________________________
 * [Sine curve drawing bot](https://youtu.be/TrV7HvBwKBI)
 * [Eleksmaker eleksdraw.](https://youtu.be/OeswYL_EhH0)
 
-## List of components required
+## List of some basic components required
  
 |Sl.NO| Components|Mechanism|Online Price(in Rs.)|Link for more information|
 |-----|----------|---------|----------|-----------------------|
