@@ -106,7 +106,8 @@ Steps|User actions|Robot actions|
 * Drawing tool cannot be replaced
 
 ##  Design model 4:
-![picsart_09-07-11 25 49](https://user-images.githubusercontent.com/42635556/45249547-c0937180-b33f-11e8-951e-cea491539971.jpg)
+![picsart_09-08-08 48 42](https://user-images.githubusercontent.com/42635556/45249795-4f09f200-b344-11e8-80fe-d29f4c7c3663.jpg)
+
 * Metallic hold for the cylindrical object
 * Cylindrical object is static and is placed vertically
 * Drawing tool moves in sliding motion 
