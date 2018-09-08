@@ -74,3 +74,11 @@ Steps|User actions|Robot actions|
 | Movement of object | Step rotation ![](https://images-na.ssl-images-amazon.com/images/I/51w6kNobNCL._AC_UL160_SR160,160_.jpg)| Uniform rotation ![](https://d177fuk0fo5wn3.cloudfront.net/images/thumbnails/180/170/detailed/2/custon_motor_200w_3000_RPM.jpg?t=1467090857)| Static | |
 |Holding object | Rubber grip ![](https://images-na.ssl-images-amazon.com/images/I/61ZFRpOR9KL._AC_UL160_SR160,160_.jpg)| Cushion hold ![](http://planetecouture.com/1540-medium_default/pin-cushion-on-suction-cup.jpg)| Metallic hold ![](https://www.thorlabs.com/images/hotspots/overlay/Lens_Holders_Cylindrical_Standard_HS.png)| Suction hold ![](http://img.banggood.com/thumb/grid/upload/2014/09/SKU143846%20(5).JPG)|
 | Movement of drawing tool| Step rotation ![](https://images-na.ssl-images-amazon.com/images/I/51w6kNobNCL._AC_UL160_SR160,160_.jpg)| Uniform rotation ![](https://d177fuk0fo5wn3.cloudfront.net/images/thumbnails/180/170/detailed/2/custon_motor_200w_3000_RPM.jpg?t=1467090857)| Static | |
+
+
+## Concept Designs
+
+
+![picsart_09-07-11 23 58](https://user-images.githubusercontent.com/42635556/45249514-216e7a00-b33f-11e8-9911-0ebc166bb882.jpg)
+![picsart_09-07-11 24 22](https://user-images.githubusercontent.com/42635556/45249515-216e7a00-b33f-11e8-999d-9b33bdc3e0c9.jpg)
+![picsart_09-07-11 25 16](https://user-images.githubusercontent.com/42635556/45249516-216e7a00-b33f-11e8-988e-bab74d71a6bd.jpg)
