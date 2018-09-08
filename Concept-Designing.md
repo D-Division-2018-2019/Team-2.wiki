@@ -76,9 +76,19 @@ Steps|User actions|Robot actions|
 | Movement of drawing tool| Step rotation ![](https://images-na.ssl-images-amazon.com/images/I/51w6kNobNCL._AC_UL160_SR160,160_.jpg)| Uniform rotation ![](https://d177fuk0fo5wn3.cloudfront.net/images/thumbnails/180/170/detailed/2/custon_motor_200w_3000_RPM.jpg?t=1467090857)| Static | |
 
 
-## Concept Designs
+# Concept Designs
 
-
+## Design model 1:
 ![picsart_09-07-11 23 58](https://user-images.githubusercontent.com/42635556/45249514-216e7a00-b33f-11e8-9911-0ebc166bb882.jpg)
+
+## Design model 2:
 ![picsart_09-07-11 24 22](https://user-images.githubusercontent.com/42635556/45249515-216e7a00-b33f-11e8-999d-9b33bdc3e0c9.jpg)
+
+
+
+## Design model 3:
 ![picsart_09-07-11 25 16](https://user-images.githubusercontent.com/42635556/45249516-216e7a00-b33f-11e8-988e-bab74d71a6bd.jpg)
+
+
+##  Design model 4:
+![picsart_09-07-11 25 49](https://user-images.githubusercontent.com/42635556/45249547-c0937180-b33f-11e8-951e-cea491539971.jpg)
