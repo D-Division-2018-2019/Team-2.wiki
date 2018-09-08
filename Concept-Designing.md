@@ -86,9 +86,6 @@ Steps|User actions|Robot actions|
 * Works on battery as well as electricity
 * Drawing tool can be replaced
 
-
-
-
 ## Design model 2:
 ![picsart_09-07-11 24 22](https://user-images.githubusercontent.com/42635556/45249515-216e7a00-b33f-11e8-999d-9b33bdc3e0c9.jpg)
 * Rubber grip hold
@@ -96,6 +93,7 @@ Steps|User actions|Robot actions|
 * Drawing tool moves in up and down sliding motion
 * Works on battery as well as electricity
 * Drawing tool can be replaced
+
 
 
 ## Design model 3:
