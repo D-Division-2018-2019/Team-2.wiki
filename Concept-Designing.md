@@ -75,7 +75,7 @@ Steps|User actions|Robot actions|
 # Concept Designs
 
 ## Design model 1:
-![picsart_09-07-11 23 58](https://user-images.githubusercontent.com/42635556/45249514-216e7a00-b33f-11e8-9911-0ebc166bb882.jpg)
+!![picsart_09-08-01 06 53](https://user-images.githubusercontent.com/42511598/45262005-214ba880-b42b-11e8-9df0-0b175296b9ba.jpg)
 * Cushion hold for the cylindrical object
 * Cylindrical object moves in uniform rotation and is placed horizontally
 * Drawing tool moves in step rotation
