@@ -97,11 +97,10 @@ Steps|User actions|Robot actions|
 ![picsart_09-09-12 12 29](https://user-images.githubusercontent.com/42511598/45262035-f6158900-b42b-11e8-9500-2fb54d5d8e3b.jpg)
 
 * Suction hold for the cylindrical object
-* Cylindrical object moves in uniform rotation and is placed horizontally
-* Drawing tool is static
-* Pores present on the drawing tool sprays ink/paint on the cylindrical object
+* Cylindrical object moves in uniform rotation and is placed vertically 
+* Drawing tool is having a binary linkage mechanism
 * Works on battery as well as electricity
-* Drawing tool cannot be replaced
+* Drawing tool can be replaced
 
 ##  Design model 4:
 
