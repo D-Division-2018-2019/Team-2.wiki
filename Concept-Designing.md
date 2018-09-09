@@ -93,7 +93,8 @@ Steps|User actions|Robot actions|
 
 
 ## Design model 3:
-![picsart_09-07-11 25 16](https://user-images.githubusercontent.com/42635556/45249516-216e7a00-b33f-11e8-988e-bab74d71a6bd.jpg)
+  
+!
 * Suction hold for the cylindrical object
 * Cylindrical object moves in uniform rotation and is placed horizontally
 * Drawing tool is static
