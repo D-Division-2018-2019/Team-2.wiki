@@ -105,6 +105,7 @@ Steps|User actions|Robot actions|
 
 ##  Design model 4:
 !
+![picsart_09-08-01 16 13](https://user-images.githubusercontent.com/42511598/45262081-a1bed900-b42c-11e8-970e-00b37aeea689.jpg)
 !
 
 * Metallic hold for the cylindrical object
