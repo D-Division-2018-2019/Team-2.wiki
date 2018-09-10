@@ -9,7 +9,7 @@ There is a need of a cylindrical drawing robot that creates styles and patterns 
 
 # Use case diagram:
 
-![use case new](https://user-images.githubusercontent.com/42511598/45250667-92b92780-b355-11e8-92e8-fb02f49650df.PNG)
+!
     Fig 2. Use case diagram
 
 #  Use cases identified:
@@ -57,7 +57,8 @@ Steps|User actions|Robot actions|
 
 # Glass box diagram:
 
-![glass final](https://user-images.githubusercontent.com/42511598/45313066-6666fc00-b54b-11e8-9524-5806386008c9.PNG)
+!
+
     Fig 3. Glass box diagram
 
 ## Morphological Chart:
