@@ -10,11 +10,11 @@
 
 | Objectives | Weightage |
 |------------|-----------|
-| Ease of use | |
-| Precision | |
-| Cost | |
-| Use of standard parts | |
-| Maintenance| |
+| Ease of use | 9 |
+| Precision | 7 |
+| Cost | 6 |
+| Use of standard parts | 4 |
+| Maintenance| 3 |
 
 # PUGH Chart:
 | Objectives | Design 1| Design 2| Design 3| Design 4|
