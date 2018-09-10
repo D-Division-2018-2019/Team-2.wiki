@@ -83,7 +83,7 @@ Steps|User actions|Robot actions|
 * Drawing tool can be replaced
 
 ## Design model 2:
-![picsart_09-07-11 24 22](https://user-images.githubusercontent.com/42635556/45249515-216e7a00-b33f-11e8-999d-9b33bdc3e0c9.jpg)
+![picsart_09-10-10 03 56](https://user-images.githubusercontent.com/42512308/45311021-8b587080-b545-11e8-83ab-768b91dd05c0.jpg)
 * Rubber grip hold for the cylindrical object
 * Cylindrical object moves in uniform rotation and is placed vertically
 * Drawing tool moves in up and down sliding motion
