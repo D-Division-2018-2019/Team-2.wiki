@@ -20,10 +20,10 @@
 | Objectives | Design 1| Design 2| Design 3| Design 4|
 |------------|---------|---------|---------|---------|
 | Ease of use |+| Datum|++|++|
-| Precision | | Datum| | |
-| Cost | | Datum| | |
-| Use of standard parts | | Datum | | |
-| Maintenance| | Datum| | |
+| Precision |++| Datum|+|0|
+| Cost |+| Datum|-|0|
+| Use of standard parts |0 | Datum |-|-|
+| Maintenance|0| Datum|-|-- |
 | +Score | | Datum| | |
 | -Score | | Datum| | |
 | Total | | Datum| | |
@@ -34,22 +34,22 @@ The basic concept selected is:
 | Design No.| Objective| Score given| Justification |
 |-----------|----------|-------------|---------------|
 | 1| Ease of use | | It is easier to load the object horizontally than placing it diagonally| 
-| | Precision | | | 
-| | Cost | | | 
-| | Use of standard parts | | |
-| | Maintenance| | | 
+| | Precision | |Mechanism used is easy and works accurately| 
+| | Cost | |Mechanism is simple and so the cost of construction is less | 
+| | Use of standard parts | | Components used are similar to that of datum and are easily available|
+| | Maintenance| |The user may find it easier to maintain and repair the robot | 
 | 2| Ease of use | | | 
 | | Precision | | | 
 | | Cost | | | 
 | | Use of standard parts | | |
 | | Maintenance| | | 
 | 3| Ease of use | |Placing the object vertically is easier than placing it diagonally or horizontally | 
-| | Precision | | | 
-| | Cost | | | 
-| | Use of standard parts | | |
-| | Maintenance| | | 
+| | Precision | |The object may wobble and thus it may make very less errors| 
+| | Cost | |The components' cost is a bit high and hence the cost of construction is more | 
+| | Use of standard parts | |The components required are not easily available and should be prepared manually|
+| | Maintenance| |The user may find it a bit difficult to repair and maintain| 
 | 4| Ease of use | |Placing object vertically is easier than placing it diagonally or horizontally | 
-| | Precision | | | 
-| | Cost | | | 
-| | Use of standard parts | | |
-| | Maintenance| | | 
+| | Precision | |Mechanism is complex and hence it can make errors | 
+| | Cost | | The components required are more and so cost is nearly equal to that of datum| 
+| | Use of standard parts | |The components required are not easily available and should be prepared manually |
+| | Maintenance| |The user may find the mechanism complicated and thus it is difficult to repair and maintain it well | 
