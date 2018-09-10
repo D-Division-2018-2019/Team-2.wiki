@@ -23,10 +23,10 @@
 | Precision |++| Datum|+|0|
 | Cost |+| Datum|-|0|
 | Use of standard parts |0 | Datum |-|-|
-| Maintenance|0| Datum|-|-- |
-| +Score | | Datum| | |
-| -Score | | Datum| | |
-| Total | | Datum| | |
+| Maintenance|0| Datum|-|- - |
+| +Score |29| Datum|25|18|
+| -Score |0| Datum|13|10|
+| Total |+29 | Datum|+12|+8|
 
 The basic concept selected is: 
 
