@@ -57,7 +57,7 @@ Steps|User actions|Robot actions|
 
 # Glass box diagram:
 
-![glass box colour](https://user-images.githubusercontent.com/42511598/45250649-132b5880-b355-11e8-9c81-621f1ae92e9c.PNG)
+![glass final](https://user-images.githubusercontent.com/42511598/45313066-6666fc00-b54b-11e8-9524-5806386008c9.PNG)
     Fig 3. Glass box diagram
 
 ## Morphological Chart:
