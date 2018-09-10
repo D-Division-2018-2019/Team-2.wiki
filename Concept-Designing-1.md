@@ -4,7 +4,7 @@ There is a need of a cylindrical drawing robot that creates styles and patterns 
 
 # Black box diagram:
 
-![black box](https://user-images.githubusercontent.com/42511598/45215207-63091180-b2ba-11e8-9f6e-f478afa298a8.PNG)
+![black final](https://user-images.githubusercontent.com/42511598/45312814-bbeed900-b54a-11e8-8e0f-8b323df10e0a.PNG)
     Fig 1. Black box diagram
 
 # Use case diagram:
