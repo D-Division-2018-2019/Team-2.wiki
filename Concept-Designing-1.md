@@ -9,7 +9,7 @@ There is a need of a cylindrical drawing robot that creates styles and patterns 
 
 # Use case diagram:
 
-!![use case final](https://user-images.githubusercontent.com/42511598/45313202-d1183780-b54b-11e8-82f2-5302d1a63df2.PNG)
+![use case final](https://user-images.githubusercontent.com/42511598/45313202-d1183780-b54b-11e8-82f2-5302d1a63df2.PNG)
     Fig 2. Use case diagram
 
 #  Use cases identified:
@@ -57,8 +57,8 @@ Steps|User actions|Robot actions|
 
 # Glass box diagram:
 
-!
 
+![glass final](https://user-images.githubusercontent.com/42511598/45313561-d629b680-b54c-11e8-8ae9-2ba2846db933.PNG)
     Fig 3. Glass box diagram
 
 ## Morphological Chart:
@@ -85,8 +85,8 @@ Steps|User actions|Robot actions|
 
 ## Design model 2:
 ![picsart_09-10-10 03 56](https://user-images.githubusercontent.com/42512308/45311021-8b587080-b545-11e8-83ab-768b91dd05c0.jpg)
-* Rubber grip hold for the cylindrical object
-* Cylindrical object moves in uniform rotation and is placed vertically
+* Suction hold for the cylindrical object
+* Cylindrical object moves in uniform rotation and is placed diagonally
 * Drawing tool moves in up and down sliding motion
 * Works on battery as well as electricity
 * Drawing tool can be replaced
