@@ -9,7 +9,7 @@ There is a need of a cylindrical drawing robot that creates styles and patterns 
 
 # Use case diagram:
 
-!
+!![use case final](https://user-images.githubusercontent.com/42511598/45313202-d1183780-b54b-11e8-82f2-5302d1a63df2.PNG)
     Fig 2. Use case diagram
 
 #  Use cases identified:
