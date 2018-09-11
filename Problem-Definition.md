@@ -34,6 +34,7 @@ Sl.no|Observations from Lit. survey|Requirements
 2.|Designs and patterns|The device must be able to draw patterns like circular, zig-zag, lines, symmetrical patterns,etc.
 3.|Holding the cylindrical object| Cushioning must be done to prevent damage to the object.
 4.| Colouring pens|All colouring pens are not able to mark over glass. Permanent markers or some similar colours should be used.
+5.| Motors and battery|Different kind of motors and a compatible battery which can run the device smoothly
 
 ### Client's major concerns
 Sl.no| Objective
