@@ -86,8 +86,8 @@ Steps|User actions|Robot actions|
 ## Design model 2:
 ![picsart_09-11-06 20 35](https://user-images.githubusercontent.com/42512308/45361309-84863800-b5ef-11e8-9f22-2a4ba08814bc.jpg)
 * Suction hold for the cylindrical object
-* Cylindrical object moves in uniform rotation and is placed diagonally
-* Drawing tool moves in up and down sliding motion
+* Cylindrical object moves in uniform rotation and is placed horizontally
+* Drawing tool moves up & down and also sideways 
 * Works on battery as well as electricity
 * Drawing tool can be replaced
 
