@@ -33,23 +33,23 @@ The basic concept selected is:
 # Justification:
 | Design No.| Objective| Score given| Justification |
 |-----------|----------|-------------|---------------|
-| 1| Ease of use | | It is easier to load the object horizontally than placing it diagonally| 
-| | Precision | |Mechanism used is easy and works accurately| 
-| | Cost | |Mechanism is simple and so the cost of construction is less | 
-| | Use of standard parts | | Components used are similar to that of datum and are easily available|
-| | Maintenance| |The user may find it easier to maintain and repair the robot | 
+| 1| Ease of use |9| It is easier to load the object horizontally than placing it diagonally| 
+| | Precision |14|Mechanism used is easy and works accurately| 
+| | Cost |6|Mechanism is simple and so the cost of construction is less | 
+| | Use of standard parts |0| Components used are similar to that of datum and are easily available|
+| | Maintenance|0|The user may find it easier to maintain and repair the robot | 
 | 2| Ease of use | | | 
 | | Precision | | | 
 | | Cost | | | 
 | | Use of standard parts | | |
 | | Maintenance| | | 
-| 3| Ease of use | |Placing the object vertically is easier than placing it diagonally or horizontally | 
-| | Precision | |The object may wobble and thus it may make very less errors| 
-| | Cost | |The components' cost is a bit high and hence the cost of construction is more | 
-| | Use of standard parts | |The components required are not easily available and should be prepared manually|
-| | Maintenance| |The user may find it a bit difficult to repair and maintain| 
-| 4| Ease of use | |Placing object vertically is easier than placing it diagonally or horizontally | 
-| | Precision | |Mechanism is complex and hence it can make errors | 
-| | Cost | | The components required are more and so cost is nearly equal to that of datum| 
-| | Use of standard parts | |The components required are not easily available and should be prepared manually |
-| | Maintenance| |The user may find the mechanism complicated and thus it is difficult to repair and maintain it well | 
+| 3| Ease of use |18|Placing the object vertically is easier than placing it diagonally or horizontally | 
+| | Precision |7|The object may wobble and thus it may make very less errors| 
+| | Cost |-6|The components' cost is a bit high and hence the cost of construction is more | 
+| | Use of standard parts |-4|The components required are not easily available and should be prepared manually|
+| | Maintenance|-3|The user may find it a bit difficult to repair and maintain| 
+| 4| Ease of use |18|Placing object vertically is easier than placing it diagonally or horizontally | 
+| | Precision |0|Mechanism is complex and hence it can make errors | 
+| | Cost |-6| The components required are more and so cost is nearly equal to that of datum| 
+| | Use of standard parts |-4|The components required are not easily available and should be prepared manually |
+| | Maintenance|-6|The user may find the mechanism complicated and thus it is difficult to repair and maintain it well | 
