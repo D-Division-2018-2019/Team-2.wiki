@@ -28,7 +28,7 @@
 | -Score |0| Datum|13|10|
 | Total |+29 | Datum|+12|+8|
 
-The basic concept selected is: 
+The basic concept selected is: Design 1 
 
 # Justification:
 | Design No.| Objective| Score given| Justification |
