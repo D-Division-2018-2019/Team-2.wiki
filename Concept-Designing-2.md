@@ -24,9 +24,9 @@
 | Cost |+| Datum|--|-|
 | Use of standard parts |0 | Datum |-|-|
 | Maintenance|0| Datum|+|0 |
-| +Score |29| Datum|25|18|
-| -Score |0| Datum|13|10|
-| Total |+29 | Datum|+12|+8|
+| +Score |6| Datum|12|9|
+| -Score |0| Datum|-23|-17|
+| Total |+6 | Datum|-11|-8|
 
 The basic concept selected is: Design 1 
 
