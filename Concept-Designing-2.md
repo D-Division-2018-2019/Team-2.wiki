@@ -61,3 +61,5 @@ Fig. 1
 
 # Function Tree:
 
+![function tree2](https://user-images.githubusercontent.com/42511598/45552743-8e0ddb00-b84f-11e8-92b3-6bf5aa1741e1.PNG)
+
