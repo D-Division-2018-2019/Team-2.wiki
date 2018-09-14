@@ -33,8 +33,8 @@ The basic concept selected is: Design 1
 # Justification:
 | Design No.| Objective| Score given| Justification |
 |-----------|----------|-------------|---------------|
-| 1| Ease of use |9| It is a bit difficult to load the object horizontally than placing it vertically| 
-| | Precision |14|Mechanism used is easy and works accurately| 
+| 1| Ease of use |0| It is a bit difficult to load the object horizontally than placing it vertically| 
+| | Precision |0|Mechanism used is easy and works accurately| 
 | | Cost |6|Mechanism is simple and so the cost of construction is less | 
 | | Use of standard parts |0| Components used are similar to that of datum and are easily available|
 | | Maintenance|0|Rack and pinion mechanism has been used which might be difficult for the user to maintain and repair| 
@@ -43,13 +43,13 @@ The basic concept selected is: Design 1
 | | Cost | | | 
 | | Use of standard parts | | |
 | | Maintenance| | | 
-| 3| Ease of use |18|Placing the object vertically is easier than placing it diagonally or horizontally | 
-| | Precision |7|The object may wobble and thus it may make very less errors| 
-| | Cost |-6|The components' cost is a bit high and hence the cost of construction of the robotic arm is more | 
+| 3| Ease of use |9|Placing the object vertically is easier than placing it diagonally or horizontally | 
+| | Precision |-7|The object may wobble and thus it may make very less errors| 
+| | Cost |-12|The components' cost is a bit high and hence the cost of construction of the robotic arm is more | 
 | | Use of standard parts |-4|The components required are not easily available and should be prepared manually|
-| | Maintenance|-3|No special mechanisms are used.So it is easier for the user to maintain the device| 
-| 4| Ease of use |18|Placing object vertically is easier than placing it diagonally or horizontally | 
-| | Precision |0|Mechanism is complex and hence it can make errors | 
+| | Maintenance|3|No special mechanisms are used.So it is easier for the user to maintain the device| 
+| 4| Ease of use |9|Placing object vertically is easier than placing it diagonally or horizontally | 
+| | Precision |-7|Mechanism is complex and hence it can make errors | 
 | | Cost |-6| The components required are more and so cost is more| 
 | | Use of standard parts |-4|The components required are not easily available and should be prepared manually |
-| | Maintenance|-6|Rack and pinion mechanism and screw mechanism has been used which may be difficult for the user to maintain and repair | 
+| | Maintenance|0|Rack and pinion mechanism and screw mechanism has been used which may be difficult for the user to maintain and repair | 
