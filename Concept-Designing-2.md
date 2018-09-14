@@ -20,7 +20,7 @@
 | Objectives | Design 1| Design 2| Design 3| Design 4|
 |------------|---------|---------|---------|---------|
 | Ease of use |0| Datum|+|+|
-| Precision |++| Datum|+|0|
+| Precision |0| Datum|-|-|
 | Cost |+| Datum|-|0|
 | Use of standard parts |0 | Datum |-|-|
 | Maintenance|0| Datum|-|- - |
