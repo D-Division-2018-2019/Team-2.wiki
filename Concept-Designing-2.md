@@ -63,3 +63,14 @@ Fig. 1
 
 ![function tree2](https://user-images.githubusercontent.com/42511598/45552743-8e0ddb00-b84f-11e8-92b3-6bf5aa1741e1.PNG)
 
+## Function and subfunctions
+|Sr.no |Function |Subfunctions|
+|------|---------|------------|
+1.|Turn on/off the device|Supply power to all electronic components|
+| | |Cut power supply from electronic components|
+2.|Hold object and drawing tool|Accept and hold the object|
+| | |Accept and hold the drawing tool|
+3.|Read user input|Read pattern choice|
+| | |Send pattern data to drawing section|
+4.|Draw pattern|Draw on cylindrical object|
+
