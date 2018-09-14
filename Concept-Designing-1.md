@@ -87,7 +87,8 @@ Steps|User actions|Robot actions|
 ![picsart_09-11-06 20 35](https://user-images.githubusercontent.com/42512308/45361309-84863800-b5ef-11e8-9f22-2a4ba08814bc.jpg)
 * Suction hold for the cylindrical object
 * Cylindrical object moves in uniform rotation and is placed horizontally
-* Drawing tool moves up & down and also sideways 
+* Drawing arm with the tool moves up and down by screw mechanism
+* The drawing tool moves left and right by belt and pulley mechanism 
 * Works on battery as well as electricity
 * Drawing tool can be replaced
 
