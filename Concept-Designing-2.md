@@ -58,3 +58,6 @@ The basic concept selected is: Design 1
 ## According to the PUGH chart, design 1 scores the highest and is the best among the 4 designs. So, design 1 is selected .
 ![picsart_09-08-01 06 53](https://user-images.githubusercontent.com/42511598/45262005-214ba880-b42b-11e8-9df0-0b175296b9ba.jpg)
 Fig. 1
+
+# Function Tree:
+
