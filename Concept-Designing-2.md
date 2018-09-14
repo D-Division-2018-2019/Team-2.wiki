@@ -61,7 +61,7 @@ Fig. 1
 
 # Function Tree:
 
-![function tree2](https://user-images.githubusercontent.com/42511598/45552743-8e0ddb00-b84f-11e8-92b3-6bf5aa1741e1.PNG)
+![capture](https://user-images.githubusercontent.com/42512308/45563077-df2ac880-b869-11e8-9e9a-db0fd20939b8.PNG)
 
 ## Function and subfunctions
 |Sr.no |Function |Subfunctions|
