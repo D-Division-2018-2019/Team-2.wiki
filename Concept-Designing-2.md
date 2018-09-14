@@ -21,7 +21,7 @@
 |------------|---------|---------|---------|---------|
 | Ease of use |0| Datum|+|+|
 | Precision |0| Datum|-|-|
-| Cost |+| Datum|-|0|
+| Cost |+| Datum|--|-|
 | Use of standard parts |0 | Datum |-|-|
 | Maintenance|0| Datum|-|- - |
 | +Score |29| Datum|25|18|
@@ -45,11 +45,11 @@ The basic concept selected is: Design 1
 | | Maintenance| | | 
 | 3| Ease of use |18|Placing the object vertically is easier than placing it diagonally or horizontally | 
 | | Precision |7|The object may wobble and thus it may make very less errors| 
-| | Cost |-6|The components' cost is a bit high and hence the cost of construction is more | 
+| | Cost |-6|The components' cost is a bit high and hence the cost of construction of the robotic arm is more | 
 | | Use of standard parts |-4|The components required are not easily available and should be prepared manually|
 | | Maintenance|-3|The user may find it a bit difficult to repair and maintain| 
 | 4| Ease of use |18|Placing object vertically is easier than placing it diagonally or horizontally | 
 | | Precision |0|Mechanism is complex and hence it can make errors | 
-| | Cost |-6| The components required are more and so cost is nearly equal to that of datum| 
+| | Cost |-6| The components required are more and so cost is more| 
 | | Use of standard parts |-4|The components required are not easily available and should be prepared manually |
 | | Maintenance|-6|The user may find the mechanism complicated and thus it is difficult to repair and maintain it well | 
