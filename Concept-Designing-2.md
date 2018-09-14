@@ -19,7 +19,7 @@
 # PUGH Chart:
 | Objectives | Design 1| Design 2| Design 3| Design 4|
 |------------|---------|---------|---------|---------|
-| Ease of use |+| Datum|++|++|
+| Ease of use |0| Datum|+|+|
 | Precision |++| Datum|+|0|
 | Cost |+| Datum|-|0|
 | Use of standard parts |0 | Datum |-|-|
@@ -33,7 +33,7 @@ The basic concept selected is: Design 1
 # Justification:
 | Design No.| Objective| Score given| Justification |
 |-----------|----------|-------------|---------------|
-| 1| Ease of use |9| It is easier to load the object horizontally than placing it diagonally| 
+| 1| Ease of use |9| It is a bit difficult to load the object horizontally than placing it vertically| 
 | | Precision |14|Mechanism used is easy and works accurately| 
 | | Cost |6|Mechanism is simple and so the cost of construction is less | 
 | | Use of standard parts |0| Components used are similar to that of datum and are easily available|
