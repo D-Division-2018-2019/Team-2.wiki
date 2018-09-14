@@ -81,5 +81,6 @@ Fig. 2
 
 
 ## Clustering of the systems
-
+![capture3](https://user-images.githubusercontent.com/42512308/45565467-3f713880-b871-11e8-86e5-7aa31da649af.PNG)
+Fig. 3
 
