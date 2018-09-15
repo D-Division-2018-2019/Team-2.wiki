@@ -85,44 +85,37 @@ Fig. 2
 Fig. 3
 
 ### Subsystems identified
-* Power system
-* Electronics
-* Holding system
-* Drawing system
+* Drawing unit
+* Holding unit
+* Input system
 
 ## Interactions between subsystems
-1.Power system
-| |Electronics|Holding system|Drawing system|
-|-|-----------|--------------|--------------|
-|Material|0|0|0|
-|Data|0|0|0|
-|Energy |1|1|1|
-|Spatial arrangemnts|1|0|0|
+1.Drawing unit
+
+| ||Holding unit|Input system|
+|-|-------------|------------|
+|Material|0|0|
+|Data|0|0|
+|Energy |1|1|
+|Spatial arrangements|1|0|
 
 
-2.Electronics
-| |Power system|Holding system|Drawing system|
-|-|-----------|--------------|--------------|
-|Material|0|0|0|
-|Data|0|1|1|
-|Energy |
-|Spatial arrangemnts|
-
-3.Holding system
-| |Electronics|Power system|Drawing system|
-|-|-----------|--------------|--------------|
-|Material|
-|Data|
-|Energy |
-|Spatial arrangemnts|
+2.Holding unit
 
 
-4.Drawing system
-| |Electronics|Holding system|Power system|
-|-|-----------|--------------|--------------|
-|Material|
-|Data|
-|Energy |
-|Spatial arrangemnts|
+| ||Drawing unit|Input system|
+|-|-------------|------------|
+|Material|0|0|
+|Data|0|0|
+|Energy |1|1|
+|Spatial arrangements|1|0|
 
 
+3.Input system
+
+| ||Holding unit|Drawing unit|
+|-|-------------|------------|
+|Material|0|0|
+|Data|0|0|
+|Energy |1|1|
+|Spatial arrangements|1|0|
