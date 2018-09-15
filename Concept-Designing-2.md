@@ -97,6 +97,8 @@ Fig. 2
 |Energy |0|0|
 |Spatial arrangements|1|0|
 
+Justifications:
+Drawing unit--> Holding unit(Spatial arrangement) : Drawing unit and Holding unit touch each other in order to draw on the object
 
 2.Holding unit
 
@@ -108,6 +110,9 @@ Fig. 2
 |Energy |0|0|
 |Spatial arrangements|1|0|
 
+Justifications:
+Holding unit--> Drawing unit(Spatial arrangement) : Holding unit and Drawing unit touch each other in order to draw on the object
+
 
 3.Input system
 
@@ -117,3 +122,12 @@ Fig. 2
 |Data|1|1|
 |Energy |1|1|
 |Spatial arrangements|0|0|
+
+
+Justifications:
+Input system--> Holding unit(Data) : Input system sends data to holding unit in order to rotate the object
+Input system--> Drawing unit(Data) : Input system sends data to drawing unit in order to control the drawing tool
+Input system--> Holding unit(Energy) : Input system transfers energy to holding unit in order to supply power to all the components in holding unit
+Input system--> Drawing unit(Energy) : Input system transfers energy to drawing unit in order to supply power to all the components in drawing unit
+
+
