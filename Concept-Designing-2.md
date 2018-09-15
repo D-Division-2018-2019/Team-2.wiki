@@ -98,7 +98,7 @@ Fig. 2
 |Spatial arrangements|1|0|
 
 ### Justifications:
-**Drawing unit--> Holding unit(Spatial arrangement) :** Holding unit and Drawing unit touch each other in order to draw on the object and are attached to the same base. Holding unit is attached to the base using a stepper motor and adjustor while drawing unit is attached to the base with a permanent joint.
+**Drawing unit--> Holding unit(Spatial arrangement) :** Holding unit and Drawing unit touch each other in order to draw on the object and are attached to the same base. Drawing unit is attached to the Holding unit  with a permanent joint.
 
 
 ### 2.Holding unit
@@ -112,7 +112,8 @@ Fig. 2
 |Spatial arrangements|1|0|
 
 ### Justifications:
-**Holding unit--> Drawing unit(Spatial arrangement) :** Holding unit and Drawing unit touch each other in order to draw on the object and are attached to the same base. Holding unit is attached to the base using a stepper motor and adjustor while drawing unit is attached to the base with a permanent joint.
+**Holding unit--> Drawing unit(Spatial arrangement) :** Holding unit and Drawing unit touch each other in order to draw on the object and are attached to the same base. Drawing unit is attached to the Holding unit  with a permanent joint.
+
 
 
 ### 3.Input system
