@@ -23,7 +23,7 @@
 | Precision |7|0| Datum|-|-|
 | Cost |6|+| Datum|--|-|
 | Use of standard parts |4|0 | Datum |-|-|
-| Maintenance|0| Datum|3|+|0 |
+| Maintenance|3|0| Datum|+|0 |
 | +Score | |6| Datum|12|9|
 | -Score | |0| Datum|-23|-17|
 | Total | |+6 | Datum|-11|-8|
@@ -88,7 +88,7 @@ Fig. 2
 * Input system
 
 ## Interactions between subsystems
-1.Drawing unit
+### 1.Drawing unit
 
 |  |Holding unit|Input system|
 |--|-------------|------------|
@@ -97,10 +97,10 @@ Fig. 2
 |Energy |0|0|
 |Spatial arrangements|1|0|
 
-Justifications:
-Drawing unit--> Holding unit(Spatial arrangement) : Drawing unit and Holding unit touch each other in order to draw on the object
+### Justifications:
+**Drawing unit--> Holding unit(Spatial arrangement) :** Drawing unit and Holding unit touch each other in order to draw on the object
 
-2.Holding unit
+### 2.Holding unit
 
 
 | |Drawing unit|Input system|
@@ -110,11 +110,11 @@ Drawing unit--> Holding unit(Spatial arrangement) : Drawing unit and Holding uni
 |Energy |0|0|
 |Spatial arrangements|1|0|
 
-Justifications:
-Holding unit--> Drawing unit(Spatial arrangement) : Holding unit and Drawing unit touch each other in order to draw on the object
+### Justifications:
+**Holding unit--> Drawing unit(Spatial arrangement) :** Holding unit and Drawing unit touch each other in order to draw on the object
 
 
-3.Input system
+### 3.Input system
 
 | |Holding unit|Drawing unit|
 |-|-------------|------------|
@@ -124,10 +124,13 @@ Holding unit--> Drawing unit(Spatial arrangement) : Holding unit and Drawing uni
 |Spatial arrangements|0|0|
 
 
-Justifications:
-Input system--> Holding unit(Data) : Input system sends data to holding unit in order to rotate the object
-Input system--> Drawing unit(Data) : Input system sends data to drawing unit in order to control the drawing tool
-Input system--> Holding unit(Energy) : Input system transfers energy to holding unit in order to supply power to all the components in holding unit
-Input system--> Drawing unit(Energy) : Input system transfers energy to drawing unit in order to supply power to all the components in drawing unit
+### Justifications:
+**Input system--> Holding unit(Data) :** Input system sends data to holding unit in order to rotate the object
+
+**Input system--> Drawing unit(Data) :** Input system sends data to drawing unit in order to control the drawing tool
+
+**Input system--> Holding unit(Energy) :** Input system transfers energy to holding unit in order to supply power to all the components in holding unit
+
+**Input system--> Drawing unit(Energy) :** Input system transfers energy to drawing unit in order to supply power to all the components in drawing unit
 
 
