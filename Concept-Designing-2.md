@@ -94,7 +94,7 @@ Fig. 2
 |--|-------------|------------|
 |Material|0|0|
 |Data|0|0|
-|Energy |1|1|
+|Energy |0|0|
 |Spatial arrangements|1|0|
 
 
@@ -105,7 +105,7 @@ Fig. 2
 |-|-------------|------------|
 |Material|0|0|
 |Data|0|0|
-|Energy |1|1|
+|Energy |0|0|
 |Spatial arrangements|1|0|
 
 
@@ -114,6 +114,6 @@ Fig. 2
 | |Holding unit|Drawing unit|
 |-|-------------|------------|
 |Material|0|0|
-|Data|0|0|
+|Data|1|1|
 |Energy |1|1|
-|Spatial arrangements|1|0|
+|Spatial arrangements|0|0|
