@@ -17,16 +17,16 @@
 | Maintenance| 3 |
 
 # PUGH Chart:
-| Objectives | Design 1| Design 2| Design 3| Design 4|
-|------------|---------|---------|---------|---------|
-| Ease of use |0| Datum|+|+|
-| Precision |0| Datum|-|-|
-| Cost |+| Datum|--|-|
-| Use of standard parts |0 | Datum |-|-|
-| Maintenance|0| Datum|+|0 |
-| +Score |6| Datum|12|9|
-| -Score |0| Datum|-23|-17|
-| Total |+6 | Datum|-11|-8|
+| Objectives |Weightage | Design 1| Design 2| Design 3| Design 4|
+|------------|----------|---------|---------|---------|---------|
+| Ease of use |9|0| Datum|+|+|
+| Precision |7|0| Datum|-|-|
+| Cost |6|+| Datum|--|-|
+| Use of standard parts |4|0 | Datum |-|-|
+| Maintenance|0| Datum|3|+|0 |
+| +Score | |6| Datum|12|9|
+| -Score | |0| Datum|-23|-17|
+| Total | |+6 | Datum|-11|-8|
 
 The basic concept selected is: Design 1 
 
@@ -38,11 +38,11 @@ The basic concept selected is: Design 1
 | | Cost |6|Mechanism is simple and so the cost of construction is less | 
 | | Use of standard parts |0| Components used are similar to that of datum and are easily available|
 | | Maintenance|0|Rack and pinion mechanism has been used which might be difficult for the user to maintain and repair| 
-| 2| Ease of use | | | 
-| | Precision | | | 
-| | Cost | | | 
-| | Use of standard parts | | |
-| | Maintenance| | | 
+| 2| Ease of use | |-| 
+| | Precision | |-| 
+| | Cost | |-| 
+| | Use of standard parts | |-|
+| | Maintenance| |-| 
 | 3| Ease of use |9|Placing the object vertically is easier than placing it diagonally or horizontally | 
 | | Precision |-7|The object may wobble and thus it may make very less errors| 
 | | Cost |-12|The components' cost is a bit high and hence the cost of construction of the robotic arm is more | 
@@ -68,21 +68,19 @@ Fig. 1
 |------|---------|------------|
 1.|Turn on/off the device|Supply power to all electronic components|
 | | |Cut power supply from electronic components|
-2.|Hold object and drawing tool|Accept and hold the object|
-| | |Accept and hold the drawing tool|
-3.|Read user input|Read pattern choice|
+2.|Read user input|Read pattern choice|
 | | |Send pattern data to drawing section|
+3.|Hold object and drawing tool|Accept and hold the object|
+| | |Accept and hold the drawing tool|
 4.|Draw pattern|Draw on cylindrical object|
 
 
-## Clustering of associated functions and sub functions into module chunks 
- ![capture2](https://user-images.githubusercontent.com/42512308/45563779-04203b00-b86c-11e8-85e6-90fb875ce264.PNG)
-Fig. 2
+
 
 
 ## Clustering of the systems
-![capture3](https://user-images.githubusercontent.com/42512308/45565467-3f713880-b871-11e8-86e5-7aa31da649af.PNG)
-Fig. 3
+![c1](https://user-images.githubusercontent.com/42509490/45581997-f9928f80-b8c5-11e8-99aa-39cb7d6a8b07.PNG)
+Fig. 2 
 
 ### Subsystems identified
 * Drawing unit
@@ -92,8 +90,8 @@ Fig. 3
 ## Interactions between subsystems
 1.Drawing unit
 
-| ||Holding unit|Input system|
-|-|-------------|------------|
+|  |Holding unit|Input system|
+|--|-------------|------------|
 |Material|0|0|
 |Data|0|0|
 |Energy |1|1|
@@ -103,7 +101,7 @@ Fig. 3
 2.Holding unit
 
 
-| ||Drawing unit|Input system|
+| |Drawing unit|Input system|
 |-|-------------|------------|
 |Material|0|0|
 |Data|0|0|
@@ -113,7 +111,7 @@ Fig. 3
 
 3.Input system
 
-| ||Holding unit|Drawing unit|
+| |Holding unit|Drawing unit|
 |-|-------------|------------|
 |Material|0|0|
 |Data|0|0|
