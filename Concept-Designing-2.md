@@ -85,4 +85,44 @@ Fig. 2
 Fig. 3
 
 ### Subsystems identified
-* 
+* Power system
+* Electronics
+* Holding system
+* Drawing system
+
+## Interactions between subsystems
+1.Power system
+| |Electronics|Holding system|Drawing system|
+|-|-----------|--------------|--------------|
+|Material|0|0|0|
+|Data|0|0|0|
+|Energy |1|1|1|
+|Spatial arrangemnts|1|0|0|
+
+
+2.Electronics
+| |Power system|Holding system|Drawing system|
+|-|-----------|--------------|--------------|
+|Material|0|0|0|
+|Data|0|1|1|
+|Energy |
+|Spatial arrangemnts|
+
+3.Holding system
+| |Electronics|Power system|Drawing system|
+|-|-----------|--------------|--------------|
+|Material|
+|Data|
+|Energy |
+|Spatial arrangemnts|
+
+
+4.Drawing system
+| |Electronics|Holding system|Power system|
+|-|-----------|--------------|--------------|
+|Material|
+|Data|
+|Energy |
+|Spatial arrangemnts|
+
+
