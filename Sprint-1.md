@@ -3,17 +3,17 @@
 ## FLOWCHART
 
 ## BILL OF MATERIALS
-|Sl.no| Part Name | Material with which the part is made| Description about part| Quantity required|
-|-----|-----------|-------------------------------------|-----------------------|------------------|
-|1|Micro Controller| Arduino Mega 2560| | 1
-|2|Stepper Motor| -| 5V| 1
-|3|Stepper motor driver|-||1
-|4|Servo Motor|-| 5V|1
-|5|Wires Pack|-|M/F and M/M|20|
-|6|Breadboard|-|Half size|1|
-|7|Sliding Rod| Steel|L-20cm,d=0.6cm|2|
-|8|Body panel| Acrylic sheet||1|
-|9|Sliding unit| Acrylic sheet||4|
-|10|Rack and Pinion|-|-|2|
+|Sl.no| Part Name | Material with which the part is made| Description about part| Quantity required|Fabrication Process|
+|-----|-----------|-------------------------------------|-----------------------|------------------|-----------|
+|1|Micro Controller| Arduino Mega 2560| | 1|-|
+|2|Stepper Motor| -| 5V| 1|-|
+|3|Stepper motor driver|-||1|-|
+|4|Servo Motor|-| 5V|1|-|
+|5|Wires Pack|-|M/F and M/M|20|-|
+|6|Breadboard|-|Half size|1|-|
+|7|Sliding Rod| Steel|L-20cm,d=0.6cm|2|-|
+|8|Body panel| Acrylic sheet||1|Laser cutting|
+|9|Sliding unit| Acrylic sheet||4|Laser cutting|
+|10|Rack and Pinion|-|-|2|-|
 
 
