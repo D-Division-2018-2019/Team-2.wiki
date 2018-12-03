@@ -13,5 +13,6 @@
 |6|Adjusting rod| Aluminium |L=25cm,D=1cm|1||
 |7|Ball bearings|-||2|-|
 |8|Spring|-|L=8cm|1|-|
+|9|Bluetooth Module|-||1|-|
 
 
