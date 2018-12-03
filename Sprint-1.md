@@ -1,5 +1,6 @@
 ## CIRCUIT DIAGRAM
 
+![img-20181203-wa0005](https://user-images.githubusercontent.com/42511598/49390409-e23da280-f74e-11e8-8412-277fa5ab12ed.jpg)
 
 ## FLOWCHART
 
