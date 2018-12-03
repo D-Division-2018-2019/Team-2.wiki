@@ -11,9 +11,11 @@
 |4|Servo Motor|-| 5V|1|-|
 |5|Wires Pack|-|M/F and M/M|20|-|
 |6|Breadboard|-|Half size|1|-|
-|7|Sliding Rod| Steel|L-20cm,d=0.6cm|2|-|
+|7|Sliding Rod| Steel|L=20cm,d=0.6cm|2|-|
 |8|Body panel| Acrylic sheet||1|Laser cutting|
 |9|Sliding unit| Acrylic sheet||4|Laser cutting|
 |10|Rack and Pinion|-|-|2|-|
+|11|Rack Support|Steel|L=20cm|1|-|
+
 
 
