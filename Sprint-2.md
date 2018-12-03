@@ -10,4 +10,8 @@
 |3|Body base| Acrylic sheet| |6|Laser cutting|
 |4|Motor & adjuster holding part| Acrylic sheet||4|Laser cutting|
 |5|Wires pack|-|M/M & M/F|20|-|
+|6|Adjusting rod| Aluminium |L=25cm,D=1cm|1||
+|7|Ball bearings|-||2|-|
+|8|Spring|-|L=8cm|1|-|
+
 
