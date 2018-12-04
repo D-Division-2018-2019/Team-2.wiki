@@ -104,7 +104,8 @@ The purpose of a ball bearing is to reduce rotational friction and support radia
 ![11061-01](https://user-images.githubusercontent.com/42512308/49455649-7ff7a700-f80d-11e8-9030-8dfa9f267b50.jpg)
 
 
-Fig. 6 Adruino Mega 2560 [[7]](https://https://www.sparkfun.com/products/11061)
+Fig. 6 Adruino Mega 2560 [[7]]
+(https://https://www.sparkfun.com/products/11061)
 
 The Arduino Mega 2560 is a widely used open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits.
 
@@ -149,7 +150,7 @@ https://commons.wikimedia.org/wiki/File:Final_render_pic_on_breadboard.png
 https://commons.wikimedia.org/wiki/File:Angular_Contact_Ball_Bearing.jpg
 
 7 Ardunino MEGA 2560. Retrieved from
-https://commons.wikimedia.org/wiki/File:Arduino-uno-perspective-transparent.png
+https://https://www.sparkfun.com/products/11061
 
 8 USB cable. Retrieved from
 https://en.wikipedia.org/wiki/File:Amazon_Basics_USB_cable.jpg
