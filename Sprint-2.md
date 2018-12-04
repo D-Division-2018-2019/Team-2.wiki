@@ -1,3 +1,4 @@
+# PLANNING
 ## CIRCUIT DIAGRAM
 ![flow3](https://user-images.githubusercontent.com/42511598/49449079-2046cf00-f800-11e8-8c9a-848645a10e12.PNG)
 
