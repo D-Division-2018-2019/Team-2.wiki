@@ -5,11 +5,11 @@
 
 ## FLOWCHART
 
-### STEPPER MOTOR
+### STEPPER MOTOR:
 
 ![stepper](https://user-images.githubusercontent.com/42511598/49449868-d5c65200-f801-11e8-946b-22402c07a753.jpg)
 
-### SERVO MOTOR
+### SERVO MOTOR:
 
 ![servo](https://user-images.githubusercontent.com/42511598/49449666-6badad00-f801-11e8-8d88-e894bf671a6a.jpg)
 
