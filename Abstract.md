@@ -1,9 +1,9 @@
-Need of the product:
+## Need of the product:
 
 * Cylindrical objects can be 
   decorated.
 
-Existing solution:
+## Existing solution:
 
 *Delta robot (cylindrical 
  drawing bot)
@@ -12,7 +12,7 @@ Existing solution:
 
 *Polar coaster drawing machine (draws on 2D sheets)
 
-Drawback of existing solution:
+## Drawback of existing solution:
 
 *Delta robot, only an cyliendrical object with fixed length can be placed on it for drawing.
 
@@ -20,11 +20,11 @@ Drawback of existing solution:
 
 *Polar coaster drawing machine can only draw on 2D sheets.
 
-How our product overcome the drawback of the existing solution:
+How our product overcame the drawback of the existing solution:
 
 *Our model can overcome all the above drawbacks,as more than one cylendrical object can be placed for drawing.Object with different length under 20cm limit can be placed as it has a spring adjuster.
 
-Functions of our project:
+## Functions of our project:
 
 *Desired patters can be drawn on the cylendrical object.
 
@@ -32,7 +32,7 @@ Functions of our project:
 
 *Patterns can be selected and fed through blutooth control device.
 
-Benifits/Advantages:
+## Benifits/Advantages:
 
 *Designs with precision is drawn on the cylendrical object.
 
