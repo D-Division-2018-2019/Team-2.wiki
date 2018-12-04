@@ -87,10 +87,6 @@ A stepper motor or step motor or stepping motor is a brushless DC electric motor
 ### DC Battery
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/12V_7.5_Ah_Lead_Acid_Battery.JPG/320px-12V_7.5_Ah_Lead_Acid_Battery.JPG)
 
-Fig. 3 DC Battery [[5]](https://commons.wikimedia.org/wiki/File:12V_7.5_Ah_Lead_Acid_Battery.JPG)
-
-An electric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices such as flashlights, smartphones, and electric cars. When a battery is supplying electric power, its positive terminal is the cathode and its negative terminal is the anode. The terminal marked negative is the source of electrons that when connected to an external circuit will flow and deliver energy to an external device. 
-
 ### Breadboard
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Final_render_pic_on_breadboard.png/320px-Final_render_pic_on_breadboard.png)
 
