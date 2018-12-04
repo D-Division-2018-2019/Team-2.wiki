@@ -70,7 +70,7 @@ ________________________________________________________________________________
 | 2   | Breadboard| Gives an easy circuiting way|50|https://youtu.be/k9jcHB9tWko
 | 3   | Ball bearing| Reduces friction,helps in rotation|40|https://youtu.be/RihQOUNsN9c
 | 4   | Pen Holder (Clothespin)| Holds the pen for design|20|
-| 5   | Arduino uno|It is the microprocessor,graphics processing unit|800|https://youtu.be/fWfhj0s5cqs
+| 5   | Arduino Mega 2560|It is the microprocessor,graphics processing unit|800|https://youtu.be/fWfhj0s5cqs
 | 6   | USB Cable| Used for connections|100|https://youtu.be/k7ts3ssKVdQ https://youtu.be/GMck43vslcU
 | 7   | Arduino IDE|...|...|https://youtu.be/nbD_V4QtNvY
 | 8   | Matlab (with Arduino IO)| Used for programming the device|...|https://youtu.be/cLOdKEkuma0
@@ -104,9 +104,9 @@ The purpose of a ball bearing is to reduce rotational friction and support radia
 ![11061-01](https://user-images.githubusercontent.com/42512308/49455649-7ff7a700-f80d-11e8-9030-8dfa9f267b50.jpg)
 
 
-Fig. 6 Adruino UNO [[7]](https://commons.wikimedia.org/wiki/File:Arduino-uno-perspective-transparent.png)
+Fig. 6 Adruino Mega 2560 [[7]](https://https://www.sparkfun.com/products/11061)
 
-The Arduino UNO is a widely used open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits.
+The Arduino Mega 2560 is a widely used open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits.
 
 ### USB cable
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Amazon_Basics_USB_cable.jpg/320px-Amazon_Basics_USB_cable.jpg)
