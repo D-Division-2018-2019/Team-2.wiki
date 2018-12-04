@@ -3,7 +3,7 @@
 * Cylindrical objects can be 
   decorated.
 
-## Existing solution:
+## Existing solutions:
 
 * Delta robot (cylindrical 
  drawing bot)
@@ -13,7 +13,7 @@
 * Polar coaster drawing machine 
   (draws on 2D sheets)
 
-## Drawback of existing solution:
+## Drawbacks of existing solutions:
 
 * Delta robot, only an      cyliendrical object with fixed     length can be placed on it for  drawing.
 
@@ -21,7 +21,7 @@
 
 * Polar coaster drawing machine can only draw on 2D sheets.
 
-## How our product overcame the drawback of the existing solution:
+## How our product overcame the drawbacks of the existing solutions:
 
 * Our model can overcome all the above drawbacks,as more than one cylendrical object can be placed for drawing.Object with different length under 20cm limit can be placed as it has a spring adjuster.
 
