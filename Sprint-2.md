@@ -11,6 +11,8 @@
 ## DROBOT APP
 ![mitapp](https://user-images.githubusercontent.com/42511598/49458105-26de4200-f812-11e8-8d2a-95556df16c45.PNG)
 
+![mitapp2](https://user-images.githubusercontent.com/42511598/49458257-7b81bd00-f812-11e8-949f-4aa14924ac95.PNG)
+
 ## BILL OF MATERIALS
 |Sl.no|Part Name| Material with which the part is made| Description about part|Quantity required|Fabrication Process|
 |-----|---------|-------------------------------------|-----------------------|-----------------|-------------------|
