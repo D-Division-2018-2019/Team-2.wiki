@@ -5,6 +5,10 @@
 
 ## FLOWCHART
 
+### SERVO MOTOR
+
+![servo](https://user-images.githubusercontent.com/42511598/49449666-6badad00-f801-11e8-8d88-e894bf671a6a.jpg)
+
 ## BILL OF MATERIALS
 |Sl.no| Part Name | Material with which the part is made| Description about part| Quantity required|Fabrication Process|
 |-----|-----------|-------------------------------------|-----------------------|------------------|-----------|
