@@ -67,14 +67,13 @@ ________________________________________________________________________________
 |Sl.NO| Components|Mechanism|Online Price(in Rs.)|Link for more information|
 |-----|----------|---------|----------|-----------------------|
 | 1   | Stepper motor| Rotates the cylindrical object in steps |250|https://youtu.be/eyqwLiowZiU
-| 2   | 12V DC Battery|Provides the device with current|800|https://youtu.be/JQfDd2YEA6M
-| 3   | Breadboard| Gives an easy circuiting way|50|https://youtu.be/k9jcHB9tWko
-| 4   | Ball bearing| Reduces friction,helps in rotation|40|https://youtu.be/RihQOUNsN9c
-| 5   | Pen Holder (Clothespin)| Holds the pen for design|20|
-| 6   | Arduino uno|It is the microprocessor,graphics processing unit|800|https://youtu.be/fWfhj0s5cqs
-| 7   | USB Cable| Used for connections|100|https://youtu.be/k7ts3ssKVdQ https://youtu.be/GMck43vslcU
-| 8   | Arduino IDE|...|...|https://youtu.be/nbD_V4QtNvY
-| 9   | Matlab (with Arduino IO)| Used for programming the device|...|https://youtu.be/cLOdKEkuma0
+| 2   | Breadboard| Gives an easy circuiting way|50|https://youtu.be/k9jcHB9tWko
+| 3   | Ball bearing| Reduces friction,helps in rotation|40|https://youtu.be/RihQOUNsN9c
+| 4   | Pen Holder (Clothespin)| Holds the pen for design|20|
+| 5   | Arduino uno|It is the microprocessor,graphics processing unit|800|https://youtu.be/fWfhj0s5cqs
+| 6   | USB Cable| Used for connections|100|https://youtu.be/k7ts3ssKVdQ https://youtu.be/GMck43vslcU
+| 7   | Arduino IDE|...|...|https://youtu.be/nbD_V4QtNvY
+| 8   | Matlab (with Arduino IO)| Used for programming the device|...|https://youtu.be/cLOdKEkuma0
 
 ## Brief about each component
 ### Stepper motor
@@ -101,7 +100,7 @@ The purpose of a ball bearing is to reduce rotational friction and support radia
 
 
 
-### Adruino UNO
+### Adruino MEGA 2560
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Arduino-uno-perspective-transparent.png/273px-Arduino-uno-perspective-transparent.png)
 
 Fig. 6 Adruino UNO [[8]](https://commons.wikimedia.org/wiki/File:Arduino-uno-perspective-transparent.png)
@@ -142,45 +141,42 @@ https://www.kickstarter.com/projects/938509544/eleksegg-cnc-drawing-machine
 4 Stepper motor. Retrieved from 
 https://www.flickr.com/photos/33504192@N00/6963535992
 
-5 DC Battery. Retrieved from
-https://commons.wikimedia.org/wiki/File:12V_7.5_Ah_Lead_Acid_Battery.JPG
-
-6 Breadboard. Retrieved from
+5 Breadboard. Retrieved from
 https://commons.wikimedia.org/wiki/File:Final_render_pic_on_breadboard.png
 
-7 Ball Bearing. Retrieved from
+6 Ball Bearing. Retrieved from
 https://commons.wikimedia.org/wiki/File:Angular_Contact_Ball_Bearing.jpg
 
-8 Ardunino uno. Retrieved from
+7 Ardunino MEGA 2560. Retrieved from
 https://commons.wikimedia.org/wiki/File:Arduino-uno-perspective-transparent.png
 
-9 USB cable. Retrieved from
+8 USB cable. Retrieved from
 https://en.wikipedia.org/wiki/File:Amazon_Basics_USB_cable.jpg
 
-10 Matlab info. Retrieved from
+9 Matlab info. Retrieved from
 https://en.m.wikipedia.org/wiki/File:Matlab_Logo.png
 
-11 Egg drawing bot. Retrieved from
+10 Egg drawing bot. Retrieved from
 http://www.dx.com/p/GKTOOLS-GK-Egg-Draw-3-Egg-Drawing-Robot-CNC-Drawing-Machine-Egg-Writing-Robot-DIY-Education-Tool-EleksMaker-AXIDRAW-Eggbot-916508426
 
-12 Ball designer bot. Retrieved from
+11 Ball designer bot. Retrieved from
 (https://youtu.be/jdTpHMvSCL4)
 
-13 Drawing on curved surfaces. Retrieved from
+12 Drawing on curved surfaces. Retrieved from
 http://sites.psu.edu/algotecton/2015/04/28/assignment-3-5-clarissa-dhaval/
  
-14 Ball emoji drawing bot. Retrieved from
+13 Ball emoji drawing bot. Retrieved from
 https://www.flickr.com/photos/oskay/5078229713/
 
-15 Tretron bot. Retrived from
+14 Tretron bot. Retrived from
 https://www.evilmadscientist.com/2016/tennis-balls-in-the-eggbot/
 
-16 Eggbot robot pro. Ritrieved from
+15 Eggbot robot pro. Ritrieved from
 https://www.robotshop.com/en/eggbot-robot-pro-kit.html
 
-17 Popular items for zigzag vase. Retrieved from
+16 Popular items for zigzag vase. Retrieved from
 https://www.etsy.com/market/zigzag_vase
 
-18 How to make beautiful flower vase|DIY flower vase painting. Retrieved from
+17 How to make beautiful flower vase|DIY flower vase painting. Retrieved from
 https://youtu.be/FRhdBdPXS9c
 
