@@ -19,5 +19,8 @@
 |10|Rack and Pinion|-|-|2|-|
 |11|Rack Support|Steel|L=20cm|1|-|
 
+## 3D MODELLING
+![sprint 1](https://user-images.githubusercontent.com/42511598/49442652-2c2a9500-f7f0-11e8-95c3-fa6bd352c34d.PNG)
+
 
 
