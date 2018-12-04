@@ -101,7 +101,8 @@ The purpose of a ball bearing is to reduce rotational friction and support radia
 
 
 ### Adruino MEGA 2560
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Arduino-uno-perspective-transparent.png/273px-Arduino-uno-perspective-transparent.png)
+![11061-01](https://user-images.githubusercontent.com/42512308/49455649-7ff7a700-f80d-11e8-9030-8dfa9f267b50.jpg)
+
 
 Fig. 6 Adruino UNO [[7]](https://commons.wikimedia.org/wiki/File:Arduino-uno-perspective-transparent.png)
 
