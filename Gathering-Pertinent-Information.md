@@ -84,9 +84,6 @@ Fig. 2 Stepper motor [[4]](https://www.flickr.com/photos/33504192@N00/6963535992
 
 A stepper motor or step motor or stepping motor is a brushless DC electric motor that divides a full rotation into a number of equal steps. The motor's position can then be commanded to move and hold at one of these steps without any position sensor for feedback (an open-loop controller), as long as the motor is carefully sized to the application in respect to torque and speed.
 
-### DC Battery
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/12V_7.5_Ah_Lead_Acid_Battery.JPG/320px-12V_7.5_Ah_Lead_Acid_Battery.JPG)
-
 ### Breadboard
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Final_render_pic_on_breadboard.png/320px-Final_render_pic_on_breadboard.png)
 
