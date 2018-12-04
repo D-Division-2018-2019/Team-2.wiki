@@ -23,6 +23,9 @@
 |11|Object holder|-|D=7cm|2|-|
 |12|Bluetooth Module|-||1|-|
 
+## 3D MODELLING
+![picsart_12-04-08 34 40](https://user-images.githubusercontent.com/42511598/49455805-cc42e700-f80d-11e8-96d1-6ad52a0041d4.jpg)
+
 # BUILDING
  The object holding unit was made with acrylic sheets by laser cutting process. A Nema 17 Stepper motor is used for the object rotation. An aluminum rod along with a spring is used as an adjuster for placing the object.  Two ball bearings are used for rotation of the object and for providing support to the adjuster.
 
