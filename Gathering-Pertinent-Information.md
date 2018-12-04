@@ -86,14 +86,14 @@ A stepper motor or step motor or stepping motor is a brushless DC electric motor
 ### Breadboard
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Final_render_pic_on_breadboard.png/320px-Final_render_pic_on_breadboard.png)
 
-Fig. 4 Breadboard [[6]](https://commons.wikimedia.org/wiki/File:Final_render_pic_on_breadboard.png)
+Fig. 4 Breadboard [[5]](https://commons.wikimedia.org/wiki/File:Final_render_pic_on_breadboard.png)
 
 A breadboard is a construction base for prototyping of electronics. Originally it was literally a bread board, a polished piece of wood used for slicing bread. In the 1970s the solderless breadboard (a.k.a. plugboard, a terminal array board) became available and nowadays the term "breadboard" is commonly used to refer to these. Because the solderless breadboard does not require soldering, it is reusable. This makes it easy to use for creating temporary prototypes and experimenting with circuit design. For this reason, solderless breadboards are also popular with students and in technological education. Older breadboard types did not have this property. 
 
 ### Ball bearing
 ![](https://upload.wikimedia.org/wikipedia/commons/c/cd/Angular_Contact_Ball_Bearing.jpg)
 
-Fig. 5 Ball bearing [[7]](https://commons.wikimedia.org/wiki/File:Angular_Contact_Ball_Bearing.jpg)
+Fig. 5 Ball bearing [[6]](https://commons.wikimedia.org/wiki/File:Angular_Contact_Ball_Bearing.jpg)
 
 A ball bearing is a type of rolling-element bearing that uses balls to maintain the separation between the bearing races.
 The purpose of a ball bearing is to reduce rotational friction and support radial and axial loads. It achieves this by using at least three races to contain the balls and transmit the loads through the balls. In most applications, one race is stationary and the other is attached to the rotating assembly (e.g., a hub or shaft). As one of the bearing races rotates it causes the balls to rotate as well. Because the balls are rolling they have a much lower coefficient of friction than if two flat surfaces were sliding against each other.
@@ -103,21 +103,21 @@ The purpose of a ball bearing is to reduce rotational friction and support radia
 ### Adruino MEGA 2560
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Arduino-uno-perspective-transparent.png/273px-Arduino-uno-perspective-transparent.png)
 
-Fig. 6 Adruino UNO [[8]](https://commons.wikimedia.org/wiki/File:Arduino-uno-perspective-transparent.png)
+Fig. 6 Adruino UNO [[7]](https://commons.wikimedia.org/wiki/File:Arduino-uno-perspective-transparent.png)
 
 The Arduino UNO is a widely used open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino.cc. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits.
 
 ### USB cable
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Amazon_Basics_USB_cable.jpg/320px-Amazon_Basics_USB_cable.jpg)
 
-Fig. 7 USB Cable [[9]](https://en.wikipedia.org/wiki/File:Amazon_Basics_USB_cable.jpg)
+Fig. 7 USB Cable [[8]](https://en.wikipedia.org/wiki/File:Amazon_Basics_USB_cable.jpg)
 
 USB (abbreviation of Universal Serial Bus) is an industry standard that establishes specifications for cables, connectors and protocols for connection, communication and power supply between personal computers and their peripheral devices.
 
 ### Matlab
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Matlab_Logo.png/267px-Matlab_Logo.png)
 
-Fig. 8 Matlab [[10]](https://en.m.wikipedia.org/wiki/File:Matlab_Logo.png)
+Fig. 8 Matlab [[9]](https://en.m.wikipedia.org/wiki/File:Matlab_Logo.png)
 
 MATLAB (matrix laboratory) is a multi-paradigm numerical computing environment and proprietary programming language developed by MathWorks. MATLAB allows matrix manipulations, plotting of functions and data, implementation of algorithms, creation of user interfaces, and interfacing with programs written in other languages, including C, C++, C#, Java, Fortran and Python.
 
