@@ -15,7 +15,7 @@
 
 ## Drawbacks of existing solutions:
 
-* Delta robot, only an      cyliendrical object with fixed     length can be placed on it for  drawing.
+* Delta robot, only       cylindrical objects with fixed     length can be placed on it for  drawing.
 
 * Eggbot can draw on only one perticular cylindrical object  that is egg.
 
