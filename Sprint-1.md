@@ -1,3 +1,4 @@
+# PLANNING:
 ## CIRCUIT DIAGRAM
 
 ![img-20181203-wa0005](https://user-images.githubusercontent.com/42511598/49390409-e23da280-f74e-11e8-8412-277fa5ab12ed.jpg)
@@ -22,5 +23,9 @@
 ## 3D MODELLING
 ![sprint 1](https://user-images.githubusercontent.com/42511598/49442652-2c2a9500-f7f0-11e8-95c3-fa6bd352c34d.PNG)
 
+# BUILDING:
+ The body panel was made with the acrylic sheet with laser cutting process. One stepper motor of 5V and one servo motor of 5V is used. Two pairs of rack and pinion is used and two steel rods of 20cm length is used for the movement of drawing unit. Pen holding unit with an adjuster is made for placing variety of pens.
 
+# TESTING:
+  The drawing section was tested by drawing lines on an object. 
 
